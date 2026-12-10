@@ -1,0 +1,2794 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مراقبه ماه رجب المرجب ۱۴۴۸</title>
+
+  <!-- GitHub Pages, SEO & Social Sharing (Eitaa / Telegram / Bale) Meta Tags -->
+  <meta name="description" content="برنامه ۳۰ روزه اعمال، اذکار، جدول مراقبه، ذکرشمار، صوت‌های معرفتی و پشتیبان‌گیری ابری ماه رجب المرجب ۱۴۴۸ — نخ تسبیح" />
+  <meta name="theme-color" content="#084741" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="مراقبه رجب ۱۴۴۸" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fa_IR" />
+  <meta property="og:title" content="مراقبه ماه رجب المرجب ۱۴۴۸" />
+  <meta property="og:description" content="برنامه ۳۰ روزه اعمال، اذکار، ذکرشمار، صوت‌های معرفتی و همگام‌سازی سوابق ماه رجب المرجب ۱۴۴۸" />
+
+  <!-- Inline SVG Favicon (No external .ico file required on GitHub Pages) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23084741'/%3E%3Cpath d='M38.5 14A18 18 0 1 0 50 45.5 14.5 14.5 0 1 1 38.5 14Z' fill='%23fcd34d'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Vazirmatn (Persian) & Amiri (Arabic/Quranic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              50: '#fdfbf7',
+              100: '#f7f2e7',
+              200: '#ede3cf',
+            },
+            emeraldDeep: {
+              600: '#0d5c54',
+              700: '#084741',
+              800: '#063631',
+              900: '#042623',
+            },
+            goldSoft: {
+              400: '#f5b841',
+              500: '#d9961f',
+              600: '#b87a10',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Vazirmatn', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .font-arabic {
+      font-family: 'Amiri', 'Traditional Arabic', Georgia, serif;
+      line-height: 2.3;
+      letter-spacing: 0.01em;
+    }
+    /* Subtle Islamic geometric pattern for hero header */
+    .islamic-pattern {
+      background-image: radial-gradient(rgba(252, 211, 77, 0.14) 1px, transparent 1px),
+                        radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+    }
+    :focus-visible { outline: 2px solid #d9961f; outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    }
+    @media print {
+      header, nav, .no-print, #backupModal, #confirmModal, #tasbihModal { display: none !important; }
+      body { background: #fff !important; color: #000 !important; padding-bottom: 0 !important; }
+      * { box-shadow: none !important; }
+    }
+    /* Smooth custom scrollbar */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(13, 92, 84, 0.25); border-radius: 999px; }
+    .dark ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.28); }
+
+    /* Custom audio range input */
+    input[type="range"].audio-range {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"].audio-range::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(13, 92, 84, 0.2);
+    }
+    .dark input[type="range"].audio-range::-webkit-slider-runnable-track {
+      background: rgba(148, 163, 184, 0.25);
+    }
+    input[type="range"].audio-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 16px;
+      width: 16px;
+      border-radius: 999px;
+      background: #0d5c54;
+      border: 2px solid #fcd34d;
+      margin-top: -5px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    }
+    .dark input[type="range"].audio-range::-webkit-slider-thumb {
+      background: #10b981;
+    }
+  </style>
+</head>
+
+<body class="bg-cream-50 dark:bg-[#0b1316] text-slate-800 dark:text-slate-100 min-h-screen pb-24 md:pb-12 transition-colors duration-200 overflow-x-hidden">
+
+  <noscript><p style="padding:16px;text-align:center">برای استفاده از این سایت، جاوااسکریپت مرورگر باید فعال باشد.</p></noscript>
+
+  <!-- Hidden Global Audio Element -->
+  <audio id="globalAudioPlayer" preload="metadata"></audio>
+
+  <!-- Hidden File Input for JSON Backup Restore -->
+  <input id="backupFileInput" type="file" accept="application/json,.json" class="hidden" onchange="handleBackupFileSelect(event)" />
+
+  <!-- ======================================================================= -->
+  <!-- HERO HEADER                                                             -->
+  <!-- ======================================================================= -->
+  <header class="bg-gradient-to-l from-emeraldDeep-900 via-emeraldDeep-700 to-emeraldDeep-600 text-white islamic-pattern shadow-lg relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-4 pt-5 pb-6 sm:py-7">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <!-- Brand & Title -->
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-2xl bg-white/10 backdrop-blur-md border border-amber-300/30 flex items-center justify-center shrink-0 shadow-inner">
+            <svg class="w-7 h-7 text-amber-300" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14.5 3.2A8.8 8.8 0 1 0 21 16.7 7.1 7.1 0 1 1 14.5 3.2Z"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-lg sm:text-2xl font-extrabold tracking-tight text-white">مراقبه ماه رجب المرجب ۱۴۴۸</h1>
+            <p class="text-xs sm:text-sm text-emerald-100/85 mt-0.5">برنامه ۳۰ روزه اعمال، اذکار و صوت‌های معرفتی — نخ تسبیح</p>
+          </div>
+        </div>
+
+        <!-- Top Utility Controls (Sync/Backup Status + Dark Mode) -->
+        <div class="flex items-center gap-2">
+          <!-- Backup & Sync Trigger Button -->
+          <button onclick="openBackupModal()" class="flex items-center gap-2 px-3 py-2 rounded-2xl bg-white/12 hover:bg-white/20 border border-white/20 text-xs sm:text-sm font-semibold text-white transition active:scale-95" title="پشتیبان‌گیری، انتقال و همگام‌سازی ابری">
+            <span id="headerSyncDot" class="w-2.5 h-2.5 rounded-full bg-emerald-300 shrink-0 shadow-sm"></span>
+            <span id="headerSyncLabel">پشتیبان و ابری</span>
+          </button>
+
+          <!-- Theme Toggle -->
+          <button onclick="toggleTheme()" id="themeToggleBtn" class="p-2.5 rounded-2xl bg-white/12 hover:bg-white/20 border border-white/20 text-amber-200 transition active:scale-95" title="تغییر حالت شب و روز" aria-label="تغییر تم">
+            <svg id="iconSun" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+            <svg id="iconMoon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation Tabs -->
+      <nav class="hidden md:flex items-center gap-2 mt-6 bg-black/20 p-1.5 rounded-2xl border border-white/10 backdrop-blur-sm">
+        <button data-tab="today" onclick="switchTab('today')" class="nav-tab-btn flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition flex items-center justify-center gap-2">
+          <span>🌙</span><span>مراقبه امروز</span>
+        </button>
+        <button data-tab="audio" onclick="switchTab('audio')" class="nav-tab-btn flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition flex items-center justify-center gap-2">
+          <span>🎧</span><span>صوت‌های مراقبه</span>
+        </button>
+        <button data-tab="matrix" onclick="switchTab('matrix')" class="nav-tab-btn flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition flex items-center justify-center gap-2">
+          <span>📅</span><span>جدول ۳۰ روزه</span>
+        </button>
+        <button data-tab="guide" onclick="switchTab('guide')" class="nav-tab-btn flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition flex items-center justify-center gap-2">
+          <span>📖</span><span>متن اعمال</span>
+        </button>
+        <button data-tab="stats" onclick="switchTab('stats')" class="nav-tab-btn flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition flex items-center justify-center gap-2">
+          <span>📊</span><span>آمار و پشتیبان</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======================================================================= -->
+  <!-- MAIN CONTAINER                                                          -->
+  <!-- ======================================================================= -->
+  <main class="max-w-5xl mx-auto px-3 sm:px-4 mt-5 space-y-5">
+
+    <!-- ===================================================================== -->
+    <!-- TAB 1: TODAY'S MORAQEBEH                                              -->
+    <!-- ===================================================================== -->
+    <section id="tab-today" class="tab-panel space-y-5">
+
+      <!-- Day Selector & Quick Controls Card -->
+      <div class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <!-- Day Switcher -->
+          <div class="flex items-center justify-between sm:justify-start gap-2 sm:gap-3">
+            <button onclick="changeDay(-1)" class="p-2.5 rounded-xl bg-cream-100 dark:bg-slate-800 hover:bg-emerald-100 dark:hover:bg-slate-700 text-emeraldDeep-700 dark:text-emerald-300 transition active:scale-95" title="روز قبل" aria-label="روز قبل">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </button>
+
+            <div class="text-center sm:text-right px-1">
+              <div class="flex items-center justify-center sm:justify-start gap-2 flex-wrap">
+                <h2 id="selectedDayTitle" class="text-lg sm:text-xl font-extrabold text-emeraldDeep-800 dark:text-emerald-300">۱ رجب المرجب</h2>
+                <span id="dayProgressBadge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emeraldDeep-700 dark:text-emerald-300">۰٪</span>
+              </div>
+              <p id="selectedDayShamsi" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">جمعه ۲۰ آذر ۱۴۰۵</p>
+            </div>
+
+            <button onclick="changeDay(1)" class="p-2.5 rounded-xl bg-cream-100 dark:bg-slate-800 hover:bg-emerald-100 dark:hover:bg-slate-700 text-emeraldDeep-700 dark:text-emerald-300 transition active:scale-95" title="روز بعد" aria-label="روز بعد">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+          </div>
+
+          <!-- Quick Actions & Surah Tawhid Capacity Switch -->
+          <div class="flex flex-wrap items-center gap-2 self-stretch sm:self-auto justify-between sm:justify-end">
+            <div class="flex items-center gap-1.5">
+              <button id="jumpTodayBtn" onclick="jumpToRealToday()" class="hidden px-2.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 dark:bg-amber-900/40 dark:hover:bg-amber-900/60 text-amber-900 dark:text-amber-200 text-xs font-bold transition">
+                📅 امروز
+              </button>
+              <button onclick="copyDayDirectLink()" title="کپی لینک مستقیم این روز" class="px-2.5 py-2 rounded-xl bg-cream-100 dark:bg-slate-800 hover:bg-emerald-100 dark:hover:bg-slate-700 border border-emerald-900/10 dark:border-slate-700 text-emeraldDeep-700 dark:text-emerald-300 text-xs font-bold transition">
+                🔗 لینک روز
+              </button>
+            </div>
+
+            <div class="flex items-center gap-1.5 bg-cream-100 dark:bg-slate-800/80 p-1 rounded-2xl border border-emerald-900/10 dark:border-slate-700">
+              <span class="text-xs font-semibold text-slate-600 dark:text-slate-300 px-1.5">طرح توحید:</span>
+              <button id="plan-1000" onclick="setTawhidPlan(1000)" class="px-2.5 py-1.5 rounded-xl text-xs font-bold transition">۱٬۰۰۰ تایی</button>
+              <button id="plan-10000" onclick="setTawhidPlan(10000)" class="px-2.5 py-1.5 rounded-xl text-xs font-bold transition">۱۰٬۰۰۰ تایی</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Occasion Banner (Shown when day has a special Islamic occasion) -->
+        <div id="dayOccasionBox" class="hidden rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-300/60 dark:border-amber-700/40 px-4 py-3 flex items-start gap-2.5">
+          <span class="text-lg leading-none mt-0.5">✨</span>
+          <div class="text-xs sm:text-sm">
+            <p id="dayOccasionTitle" class="font-bold text-amber-900 dark:text-amber-200"></p>
+            <p id="dayOccasionNote" class="text-amber-800/85 dark:text-amber-300/80 mt-0.5 leading-relaxed"></p>
+          </div>
+        </div>
+
+        <!-- Daily Progress Bar -->
+        <div>
+          <div class="w-full h-2.5 bg-cream-200 dark:bg-slate-800 rounded-full overflow-hidden">
+            <div id="dayProgressBar" class="h-full bg-gradient-to-l from-emerald-500 to-emeraldDeep-700 rounded-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Daily Hadith & Reflection Spark Card -->
+      <div class="bg-gradient-to-l from-emeraldDeep-800 to-emeraldDeep-700 text-white rounded-3xl p-4 sm:p-5 shadow-sm relative overflow-hidden">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="text-amber-300 text-lg">📜</span>
+            <h3 class="text-sm font-bold text-amber-200">حدیث و ره‌توشه معنوی روز</h3>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button onclick="copyDailyHadith()" class="px-2.5 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-xs text-emerald-100 transition">کپی</button>
+            <button onclick="toggleHadithCollapse()" id="hadithCollapseBtn" class="px-2.5 py-1 rounded-xl bg-white/10 hover:bg-white/20 text-xs text-emerald-100 transition">جمع کردن</button>
+          </div>
+        </div>
+        <div id="hadithBody" class="mt-3 space-y-2">
+          <p id="hadithArabic" class="font-arabic text-base sm:text-lg text-amber-100 leading-loose"></p>
+          <p id="hadithPersian" class="text-xs sm:text-sm text-emerald-50/95 leading-relaxed"></p>
+          <p id="hadithSource" class="text-[11px] text-emerald-200/80"></p>
+        </div>
+      </div>
+
+      <!-- Compact Daily Audio Widget -->
+      <div id="todayAudioContainer"></div>
+
+      <!-- Five Daily Prayers On-Time Card -->
+      <div class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <div class="flex items-center gap-2">
+            <span class="w-8 h-8 rounded-xl bg-emerald-100 dark:bg-emerald-900/40 text-emeraldDeep-700 dark:text-emerald-300 flex items-center justify-center text-base">🕌</span>
+            <div>
+              <h3 class="font-bold text-sm sm:text-base text-slate-800 dark:text-slate-100">نمازهای اول وقت</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">ستون مراقبه روزانه و تداوم حضور قلب</p>
+            </div>
+          </div>
+          <span id="prayersCountBadge" class="text-xs font-bold px-2.5 py-1 rounded-xl bg-cream-100 dark:bg-slate-800 text-emeraldDeep-700 dark:text-emerald-300">۰ از ۵</span>
+        </div>
+        <div id="prayersGrid" class="grid grid-cols-5 gap-2"></div>
+      </div>
+
+      <!-- Core Daily Deeds & Interactive Zikr Counters -->
+      <div class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="w-8 h-8 rounded-xl bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300 flex items-center justify-center text-base">📿</span>
+            <div>
+              <h3 class="font-bold text-sm sm:text-base text-slate-800 dark:text-slate-100">اذکار و اعمال کلیدی امروز</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">برای شمارش دقیق روی «ذکرشمار» یا دکمه + بزنید</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="dailyDeedsList" class="space-y-3"></div>
+      </div>
+
+      <!-- Morning & Evening 70x Istighfar Card -->
+      <div class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-3">
+        <div class="flex items-center gap-2">
+          <span class="w-8 h-8 rounded-xl bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 flex items-center justify-center text-base">🌅</span>
+          <div>
+            <h3 class="font-bold text-sm sm:text-base text-slate-800 dark:text-slate-100">استغفار صبح و شام ماه رجب</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400">۷۰ مرتبه صبح و ۷۰ مرتبه شب: «أَسْتَغْفِرُ اللهَ وَ أَتُوبُ إِلَیْهِ» (پس از اتمام دست‌ها را بالا ببرید و بگویید: اللَّهُمَّ اغْفِرْ لِی وَ تُبْ عَلَیَّ)</p>
+          </div>
+        </div>
+        <div id="morningEveningGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+      </div>
+
+      <!-- Daily Reflection Note -->
+      <div class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-3">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="w-8 h-8 rounded-xl bg-teal-100 dark:bg-teal-900/40 text-teal-700 dark:text-teal-300 flex items-center justify-center text-base">✍️</span>
+            <div>
+              <h3 class="font-bold text-sm sm:text-base text-slate-800 dark:text-slate-100">محاسبه نفس و یادداشت امروز</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">نکته معنوی، توفیق امروز یا عهد فردا را ثبت کنید (ذخیره خودکار)</p>
+            </div>
+          </div>
+          <span id="noteSavedIndicator" class="text-[11px] text-emerald-600 dark:text-emerald-400 font-medium opacity-0 transition-opacity">ذخیره شد ✓</span>
+        </div>
+        <textarea id="dailyNoteInput" rows="3" oninput="handleNoteInput(this.value)" placeholder="مثلاً: امروز در نماز مغرب حضور قلب بیشتری داشتم؛ فردا مراقب کنترل خشم و زبان هستم..." class="w-full rounded-2xl bg-cream-50 dark:bg-slate-900/70 border border-emerald-900/15 dark:border-slate-700 p-3.5 text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-emeraldDeep-600 dark:focus:ring-emerald-500 transition resize-y"></textarea>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 2: 30-DAY AUDIO SESSIONS                                          -->
+    <!-- ===================================================================== -->
+    <section id="tab-audio" class="tab-panel hidden space-y-5">
+      <div id="fullAudioPlayerContainer"></div>
+
+      <div class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="font-extrabold text-base sm:text-lg text-emeraldDeep-800 dark:text-emerald-300">فهرست ۳۰ جلسه صوتی مراقبه</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">هر روز یک جلسه‌ی صوتی برای همراهی در مراقبه‌ی ماه رجب</p>
+          </div>
+          <span id="audioProgressSummary" class="text-xs font-bold px-3 py-1.5 rounded-xl bg-emerald-100 dark:bg-emerald-900/40 text-emeraldDeep-700 dark:text-emerald-300">۰ از ۳۰ جلسه</span>
+        </div>
+        <div id="audioSessionList" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 3: 30-DAY MATRIX OVERVIEW                                         -->
+    <!-- ===================================================================== -->
+    <section id="tab-matrix" class="tab-panel hidden space-y-5">
+      <div class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <h2 class="font-extrabold text-base sm:text-lg text-emeraldDeep-800 dark:text-emerald-300">جدول ۳۰ روزه مراقبه رجب ۱۴۴۸</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">برای مشاهده یا ویرایش اعمال هر روز روی کارت آن بزنید</p>
+          </div>
+          <div class="flex items-center gap-3 text-[11px] text-slate-600 dark:text-slate-400">
+            <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-emerald-500 inline-block"></span>عالی (۸۰٪+)</span>
+            <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-amber-400 inline-block"></span>در حال رشد</span>
+            <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-slate-200 dark:bg-slate-700 inline-block"></span>ثبت‌نشده</span>
+          </div>
+        </div>
+        <div id="matrixGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2.5"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 4: DUAS & GUIDE                                                   -->
+    <!-- ===================================================================== -->
+    <section id="tab-guide" class="tab-panel hidden space-y-4">
+      <div class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800">
+        <h2 class="font-extrabold text-base sm:text-lg text-emeraldDeep-800 dark:text-emerald-300">متن اذکار، ادعیه و راهنمای اعمال رجب</h2>
+        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">مجموعه ادعیه مستند مفاتیح‌الجنان برای همراهی آسان در طول ماه مبارک رجب</p>
+        <button onclick="window.print()" class="no-print mt-3 px-3.5 py-2 rounded-xl bg-cream-100 dark:bg-slate-800 text-xs font-bold text-emeraldDeep-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-slate-700 transition active:scale-95">🖨️ چاپ یا ذخیره‌ی متن اعمال به‌صورت PDF</button>
+      </div>
+      <div id="guideCardsContainer" class="space-y-4"></div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 5: STATS, BACKUP & CLOUD SYNC                                     -->
+    <!-- ===================================================================== -->
+    <section id="tab-stats" class="tab-panel hidden space-y-5">
+      <!-- KPI Summary Grid -->
+      <div id="statsKpiGrid" class="grid grid-cols-2 md:grid-cols-4 gap-3"></div>
+
+      <!-- Tawhid & Istighfar Milestone Bars -->
+      <div id="statsMilestonesCard" class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-4"></div>
+
+      <!-- Dedicated Backup, Transfer & Cloud Sync Card -->
+      <div class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-6 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/70 dark:border-slate-800 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-10 h-10 rounded-2xl bg-emerald-100 dark:bg-emerald-900/40 text-emeraldDeep-700 dark:text-emerald-300 flex items-center justify-center text-xl">☁️</span>
+            <div>
+              <h2 class="font-extrabold text-base sm:text-lg text-slate-800 dark:text-slate-100">پشتیبان‌گیری، انتقال بین دستگاه‌ها و ذخیره ابری</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">اطلاعات شما به‌طور خودکار در همین مرورگر ذخیره می‌شود؛ از روش‌های زیر برای حفظ دائمی یا انتقال استفاده کنید.</p>
+            </div>
+          </div>
+          <span id="statsLastSavedText" class="text-xs font-semibold px-3 py-1.5 rounded-xl bg-cream-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">ذخیره محلی فعال</span>
+        </div>
+
+        <!-- 2-Column Sync Options Overview -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Method 1: File Backup & Restore -->
+          <div class="rounded-2xl bg-cream-50 dark:bg-slate-900/60 border border-emerald-900/10 dark:border-slate-800 p-4 space-y-3">
+            <div class="flex items-center gap-2">
+              <span class="text-lg">💾</span>
+              <h3 class="font-bold text-sm text-slate-800 dark:text-slate-100">۱. فایل پشتیبان (دانلود و بازیابی)</h3>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              تمام اعمال، شمارنده‌ها، یادداشت‌ها و وضعیت صوت‌ها را در یک فایل کم‌حجم ذخیره کنید و روی هر گوشی یا کامپیوتر دیگر بازگردانی نمایید.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button onclick="downloadBackupFile()" class="flex-1 min-w-[130px] px-3.5 py-2.5 rounded-xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white text-xs font-bold transition active:scale-95">
+                ⬇️ دانلود فایل پشتیبان
+              </button>
+              <button onclick="triggerRestoreFile()" class="flex-1 min-w-[130px] px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-emerald-50 dark:hover:bg-slate-700 border border-emeraldDeep-700/25 dark:border-slate-700 text-emeraldDeep-700 dark:text-emerald-300 text-xs font-bold transition active:scale-95">
+                ⬆️ بازیابی از فایل
+              </button>
+            </div>
+          </div>
+
+          <!-- Method 2: Fast Text Transfer Code -->
+          <div class="rounded-2xl bg-cream-50 dark:bg-slate-900/60 border border-emerald-900/10 dark:border-slate-800 p-4 space-y-3">
+            <div class="flex items-center gap-2">
+              <span class="text-lg">🔑</span>
+              <h3 class="font-bold text-sm text-slate-800 dark:text-slate-100">۲. کد انتقال سریع (بدون نیاز به فایل)</h3>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              کد پشتیبان را کپی کرده و در «پیام‌های ذخیره‌شده» ایتا، بله یا تلگرام بفرستید؛ سپس در دستگاه جدید همین‌جا وارد کنید.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button onclick="copyTransferCode()" class="flex-1 min-w-[130px] px-3.5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold transition active:scale-95">
+                📋 کپی کد پشتیبان
+              </button>
+              <button onclick="openBackupModal('code')" class="flex-1 min-w-[130px] px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-slate-700 border border-amber-500/30 dark:border-slate-700 text-amber-800 dark:text-amber-300 text-xs font-bold transition active:scale-95">
+                📥 وارد کردن کد
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Method 3: Cloud Sync Banner -->
+        <div class="rounded-2xl bg-gradient-to-l from-sky-50 to-emerald-50 dark:from-sky-950/35 dark:to-emerald-950/35 border border-sky-200/80 dark:border-sky-800/50 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-lg">🌐</span>
+              <h3 class="font-bold text-sm text-slate-800 dark:text-slate-100">۳. همگام‌سازی ابری آنلاین (بین تمام دستگاه‌ها)</h3>
+              <span id="statsCloudStatusBadge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">تنظیم‌نشده</span>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+              با اتصال پایگاه‌داده Firebase، هر کاربر با شناسه و رمز شخصی خود روی همه دستگاه‌ها سوابقش را آنلاین ذخیره و بازیابی می‌کند.
+            </p>
+          </div>
+          <button onclick="openBackupModal('cloud')" class="shrink-0 px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold transition active:scale-95">
+            تنظیم و همگام‌سازی ابری
+          </button>
+        </div>
+
+        <!-- Danger Zone: Reset All Data -->
+        <div class="pt-2 border-t border-slate-200/70 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+          <p class="text-xs text-slate-500 dark:text-slate-400">در صورت نیاز به شروع مجدد، می‌توانید سوابق ذخیره شده در این دستگاه را پاک کنید.</p>
+          <button onclick="openResetConfirmModal()" class="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/40 dark:hover:bg-rose-900/50 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800/60 text-xs font-bold transition">
+            🗑️ پاک‌سازی اطلاعات دستگاه
+          </button>
+        </div>
+      </div>
+
+      <!-- Downloads & Share -->
+      <div class="no-print bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-3">
+        <h3 class="font-bold text-sm sm:text-base text-emeraldDeep-800 dark:text-emerald-300">دانلود و اشتراک‌گذاری</h3>
+        <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">گزارش پیشرفت را برای اکسل بگیرید، فهرست پیوند صوت‌ها را ذخیره کنید، همین صفحه را چاپ کنید یا سایت را برای دیگران بفرستید.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <button onclick="downloadProgressCsv()" class="px-3.5 py-2.5 rounded-xl text-xs font-bold transition active:scale-95 bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white">⬇ گزارش پیشرفت (CSV)</button>
+          <button onclick="downloadAudioList()" class="px-3.5 py-2.5 rounded-xl text-xs font-bold transition active:scale-95 bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white">⬇ فهرست پیوند صوت‌ها</button>
+          <button onclick="window.print()" class="px-3.5 py-2.5 rounded-xl text-xs font-bold transition active:scale-95 bg-cream-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">🖨️ چاپ یا ذخیره PDF</button>
+          <button onclick="shareSite()" class="px-3.5 py-2.5 rounded-xl text-xs font-bold transition active:scale-95 bg-amber-100 dark:bg-amber-900/40 text-amber-900 dark:text-amber-200">اشتراک‌گذاری سایت</button>
+        </div>
+        <button onclick="installApp()" class="js-install hidden w-full px-3.5 py-2.5 rounded-xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white text-xs font-bold transition active:scale-95">📲 نصب سایت به‌عنوان برنامه</button>
+        <p id="iosInstallHint" class="hidden text-xs text-slate-600 dark:text-slate-400 leading-relaxed">برای نصب روی آیفون: در Safari دکمه‌ی اشتراک‌گذاری را بزنید و «Add to Home Screen» را انتخاب کنید.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- MOBILE BOTTOM NAVIGATION BAR                                            -->
+  <!-- ======================================================================= -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-[#0e181c]/95 backdrop-blur-md border-t border-emerald-900/10 dark:border-slate-800 px-2 py-1.5 shadow-[0_-4px_20px_rgba(0,0,0,0.06)]">
+    <div class="grid grid-cols-5 gap-1">
+      <button data-tab="today" onclick="switchTab('today')" class="mobile-tab-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-bold transition">
+        <span class="text-base leading-none mb-1">🌙</span><span>امروز</span>
+      </button>
+      <button data-tab="audio" onclick="switchTab('audio')" class="mobile-tab-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-bold transition">
+        <span class="text-base leading-none mb-1">🎧</span><span>صوت</span>
+      </button>
+      <button data-tab="matrix" onclick="switchTab('matrix')" class="mobile-tab-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-bold transition">
+        <span class="text-base leading-none mb-1">📅</span><span>جدول</span>
+      </button>
+      <button data-tab="guide" onclick="switchTab('guide')" class="mobile-tab-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-bold transition">
+        <span class="text-base leading-none mb-1">📖</span><span>اعمال</span>
+      </button>
+      <button data-tab="stats" onclick="switchTab('stats')" class="mobile-tab-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-bold transition">
+        <span class="text-base leading-none mb-1">📊</span><span>آمار</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======================================================================= -->
+  <!-- FULL-SCREEN TASBIH (ZIKR COUNTER) MODAL                                 -->
+  <!-- ======================================================================= -->
+  <div id="tasbihModal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-[#111c20] w-full max-w-md rounded-3xl p-5 sm:p-6 shadow-2xl border border-emerald-900/15 dark:border-slate-700 space-y-5">
+      <div class="flex items-start justify-between gap-2">
+        <div>
+          <h3 id="tasbihTitle" class="font-extrabold text-base sm:text-lg text-emeraldDeep-800 dark:text-emerald-300">ذکرشمار</h3>
+          <p id="tasbihSubtitle" class="text-xs text-slate-500 dark:text-slate-400 mt-0.5"></p>
+        </div>
+        <button onclick="closeTasbihModal()" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition" aria-label="بستن">✕</button>
+      </div>
+
+      <div id="tasbihArabic" class="font-arabic text-center text-lg sm:text-xl text-emeraldDeep-800 dark:text-amber-200 bg-cream-50 dark:bg-slate-900/70 rounded-2xl p-3.5 border border-emerald-900/10 dark:border-slate-800"></div>
+
+      <!-- Large Tactile Tap Button -->
+      <div class="flex flex-col items-center">
+        <button id="tasbihTapCircle" onclick="incrementActiveCounter(1)" class="w-48 h-48 rounded-full bg-gradient-to-br from-emeraldDeep-600 via-emeraldDeep-700 to-emeraldDeep-900 text-white shadow-xl border-4 border-amber-300/60 flex flex-col items-center justify-center select-none active:scale-95 transition-transform duration-100 focus:outline-none">
+          <span id="tasbihCountDisplay" class="text-5xl font-extrabold tracking-tight">۰</span>
+          <span id="tasbihTargetDisplay" class="text-xs text-amber-200 mt-1.5 font-semibold">از ۱۰۰</span>
+          <span class="text-[11px] text-emerald-100/75 mt-2">لمس کنید</span>
+        </button>
+
+        <!-- Progress bar inside modal -->
+        <div class="w-full h-2 bg-cream-200 dark:bg-slate-800 rounded-full overflow-hidden mt-4">
+          <div id="tasbihProgressBar" class="h-full bg-amber-400 rounded-full transition-all duration-200" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Secondary Counter Controls -->
+      <div class="grid grid-cols-4 gap-2">
+        <button onclick="incrementActiveCounter(-1)" class="py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 transition">۱-</button>
+        <button onclick="incrementActiveCounter(10)" class="py-2.5 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 hover:bg-emerald-200 dark:hover:bg-emerald-900 text-xs font-bold text-emeraldDeep-800 dark:text-emerald-200 transition">۱۰+</button>
+        <button onclick="completeActiveCounter()" class="py-2.5 rounded-xl bg-amber-100 dark:bg-amber-900/50 hover:bg-amber-200 dark:hover:bg-amber-900 text-xs font-bold text-amber-900 dark:text-amber-200 transition">تکمیل ✓</button>
+        <button onclick="resetActiveCounter()" class="py-2.5 rounded-xl bg-rose-50 dark:bg-rose-950/50 hover:bg-rose-100 dark:hover:bg-rose-900/60 text-xs font-bold text-rose-700 dark:text-rose-300 transition">صفر</button>
+      </div>
+
+      <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 pt-1">
+        <label class="flex items-center gap-2 cursor-pointer select-none">
+          <input id="tasbihSoundToggle" type="checkbox" onchange="toggleTasbihSound(this.checked)" class="rounded accent-emeraldDeep-700" />
+          <span>صدای تیک آرام و لرزش لمسی</span>
+        </label>
+        <button onclick="closeTasbihModal()" class="font-bold text-emeraldDeep-700 dark:text-emerald-300 hover:underline">ثبت و بستن</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- BACKUP, TRANSFER CODE & CLOUD SYNC MODAL                                -->
+  <!-- ======================================================================= -->
+  <div id="backupModal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div class="bg-white dark:bg-[#111c20] w-full max-w-xl rounded-3xl p-5 sm:p-6 shadow-2xl border border-emerald-900/15 dark:border-slate-700 my-auto max-h-[92vh] overflow-y-auto space-y-5">
+      <!-- Modal Header -->
+      <div class="flex items-start justify-between gap-3 border-b border-slate-200/70 dark:border-slate-800 pb-3">
+        <div>
+          <h3 class="font-extrabold text-base sm:text-lg text-emeraldDeep-800 dark:text-emerald-300">پشتیبان‌گیری و همگام‌سازی سوابق</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">حفظ دائمی اعمال و انتقال آسان بین گوشی، تبلت و کامپیوتر</p>
+        </div>
+        <button onclick="closeBackupModal()" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition" aria-label="بستن">✕</button>
+      </div>
+
+      <!-- Inner Modal Tabs -->
+      <div class="grid grid-cols-3 gap-1.5 bg-cream-100 dark:bg-slate-900 p-1 rounded-2xl">
+        <button id="bmTab-file" onclick="switchBackupModalTab('file')" class="py-2 px-2 rounded-xl text-xs font-bold transition">💾 فایل پشتیبان</button>
+        <button id="bmTab-code" onclick="switchBackupModalTab('code')" class="py-2 px-2 rounded-xl text-xs font-bold transition">🔑 کد انتقال</button>
+        <button id="bmTab-cloud" onclick="switchBackupModalTab('cloud')" class="py-2 px-2 rounded-xl text-xs font-bold transition">☁️ فضای ابری</button>
+      </div>
+
+      <!-- PANEL A: FILE BACKUP -->
+      <div id="bmPanel-file" class="space-y-4">
+        <div class="rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/70 dark:border-emerald-800/40 p-3.5 text-xs text-emerald-900 dark:text-emerald-200 leading-relaxed">
+          سوابق شما به‌طور خودکار در حافظه همین مرورگر ذخیره می‌شود. برای اطمینان بیشتر (پیش از پاک کردن کش مرورگر یا تعویض گوشی)، هر چند روز یک‌بار فایل پشتیبان بگیرید.
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button onclick="downloadBackupFile()" class="p-4 rounded-2xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white text-right space-y-1 transition active:scale-[0.99]">
+            <div class="font-bold text-sm">⬇️ دانلود فایل پشتیبان (JSON)</div>
+            <div class="text-[11px] text-emerald-100/85">ذخیره کامل تمام ۳۰ روز در یک فایل</div>
+          </button>
+
+          <button onclick="triggerRestoreFile()" class="p-4 rounded-2xl bg-cream-100 dark:bg-slate-800 hover:bg-emerald-100/70 dark:hover:bg-slate-700 border border-emerald-900/15 dark:border-slate-700 text-right space-y-1 transition active:scale-[0.99]">
+            <div class="font-bold text-sm text-emeraldDeep-800 dark:text-emerald-300">⬆️ بازیابی از فایل پشتیبان</div>
+            <div class="text-[11px] text-slate-600 dark:text-slate-400">انتخاب فایل JSON و بازگردانی سوابق</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- PANEL B: FAST TRANSFER CODE -->
+      <div id="bmPanel-code" class="hidden space-y-4">
+        <div class="space-y-2">
+          <label class="block text-xs font-bold text-slate-700 dark:text-slate-200">۱. دریافت کد پشتیبان فعلی شما:</label>
+          <div class="flex gap-2">
+            <button onclick="copyTransferCode()" class="flex-1 py-2.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold transition">📋 کپی کد پشتیبان</button>
+            <button onclick="copyRestoreLink()" class="flex-1 py-2.5 px-4 rounded-xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white text-xs font-bold transition">🔗 کپی لینک انتقال</button>
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">می‌توانید کد یا لینک را برای خودتان در ایتا، بله یا تلگرام بفرستید و با باز کردن آن در گوشی دیگر، سوابق را منتقل کنید.</p>
+        </div>
+
+        <div class="border-t border-slate-200/70 dark:border-slate-800 pt-4 space-y-2">
+          <label for="restoreCodeTextarea" class="block text-xs font-bold text-slate-700 dark:text-slate-200">۲. بازیابی سوابق با کد انتقال:</label>
+          <textarea id="restoreCodeTextarea" rows="3" dir="ltr" placeholder="RAJAB1448:..." class="w-full rounded-2xl bg-cream-50 dark:bg-slate-900 border border-emerald-900/15 dark:border-slate-700 p-3 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-emeraldDeep-600"></textarea>
+          <button onclick="restoreFromTransferCode()" class="w-full py-2.5 rounded-xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white text-xs font-bold transition">
+            ✅ بررسی و بازیابی از کد
+          </button>
+        </div>
+      </div>
+
+      <!-- PANEL C: CLOUD SYNC (FIREBASE REST - ZERO SERVER NEEDED) -->
+      <div id="bmPanel-cloud" class="hidden space-y-4">
+        <!-- Cloud Status Header -->
+        <div id="cloudStatusBanner" class="rounded-2xl p-3.5 text-xs leading-relaxed border"></div>
+
+        <!-- User Sync Credentials Form -->
+        <div class="space-y-3">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="cloudSyncUser" class="block text-xs font-bold text-slate-700 dark:text-slate-200 mb-1">شناسه شخصی (انگلیسی)</label>
+              <input id="cloudSyncUser" type="text" dir="ltr" placeholder="مثلاً: ali_rajab" class="w-full rounded-xl bg-cream-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 px-3 py-2.5 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-sky-500" />
+            </div>
+            <div>
+              <label for="cloudSyncPin" class="block text-xs font-bold text-slate-700 dark:text-slate-200 mb-1">رمز شخصی (حداقل ۴ کاراکتر)</label>
+              <input id="cloudSyncPin" type="password" dir="ltr" placeholder="••••••" class="w-full rounded-xl bg-cream-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 px-3 py-2.5 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-sky-500" />
+            </div>
+          </div>
+
+          <label class="flex items-center gap-2 text-xs text-slate-700 dark:text-slate-300 cursor-pointer select-none">
+            <input id="cloudAutoSyncToggle" type="checkbox" onchange="toggleCloudAutoSync(this.checked)" class="rounded accent-sky-600" />
+            <span>همگام‌سازی خودکار پس از هر تغییر (در صورت متصل بودن فضای ابری)</span>
+          </label>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+            <button id="cloudUploadBtn" onclick="cloudSyncUpload()" class="py-2.5 px-4 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold transition flex items-center justify-center gap-1.5">
+              <span>☁️⬆️</span><span>ذخیره در فضای ابری</span>
+            </button>
+            <button id="cloudDownloadBtn" onclick="cloudSyncDownload()" class="py-2.5 px-4 rounded-xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white text-xs font-bold transition flex items-center justify-center gap-1.5">
+              <span>☁️⬇️</span><span>دریافت از فضای ابری</span>
+            </button>
+          </div>
+          <p id="cloudActionFeedback" class="text-xs font-medium min-h-[18px]"></p>
+        </div>
+
+        <!-- Optional Admin / Advanced Firebase URL Configuration -->
+        <details class="rounded-2xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 p-3.5 text-xs">
+          <summary class="font-bold text-slate-700 dark:text-slate-200 cursor-pointer select-none">
+            ⚙️ تنظیم آدرس پایگاه‌داده ابری (راهنمای رایگان Firebase برای مدیر سایت)
+          </summary>
+          <div class="mt-3 space-y-2.5 text-slate-600 dark:text-slate-400 leading-relaxed">
+            <p>
+              چون GitHub Pages هاست استاتیک است، برای فعال شدن «ذخیره ابری» کافیست در سایت رایگان <span class="font-mono text-sky-600 dark:text-sky-400">console.firebase.google.com</span> یک پروژه و یک <strong>Realtime Database</strong> بسازید و آدرس آن را در متغیر <code class="px-1 py-0.5 rounded bg-slate-200 dark:bg-slate-800">CLOUD_SYNC_CONFIG.firebaseDbUrl</code> داخل فایل <code class="px-1 py-0.5 rounded bg-slate-200 dark:bg-slate-800">index.html</code> قرار دهید (یا همین‌جا برای تست وارد کنید):
+            </p>
+            <div class="flex gap-2">
+              <input id="customFirebaseUrlInput" type="url" dir="ltr" placeholder="https://your-project-default-rtdb.firebaseio.com" class="flex-1 rounded-xl bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-700 px-3 py-2 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-sky-500" />
+              <button onclick="saveCustomFirebaseUrl()" class="px-3.5 py-2 rounded-xl bg-slate-800 dark:bg-slate-700 hover:bg-slate-900 text-white text-xs font-bold shrink-0 transition">ذخیره آدرس</button>
+            </div>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400">
+              امنیت کاربران: شناسه و رمز هر کاربر در مرورگر با الگوریتم SHA-256 به یک کلید غیرقابل حدس تبدیل می‌شود تا هر کس فقط به سوابق خودش دسترسی داشته باشد.
+            </p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- CUSTOM CONFIRMATION MODAL (REPLACES NATIVE confirm() / alert())         -->
+  <!-- ======================================================================= -->
+  <div id="confirmModal" class="fixed inset-0 z-[60] hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-[#111c20] w-full max-w-sm rounded-3xl p-5 shadow-2xl border border-emerald-900/15 dark:border-slate-700 space-y-4">
+      <div class="flex items-start gap-3">
+        <span id="confirmModalIcon" class="text-2xl leading-none">⚠️</span>
+        <div>
+          <h3 id="confirmModalTitle" class="font-extrabold text-base text-slate-800 dark:text-slate-100">تأیید عملیات</h3>
+          <p id="confirmModalMessage" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1.5 leading-relaxed"></p>
+        </div>
+      </div>
+      <div class="flex items-center justify-end gap-2 pt-1">
+        <button onclick="closeConfirmModal()" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 transition">انصراف</button>
+        <button id="confirmModalOkBtn" onclick="executePendingConfirm()" class="px-4 py-2 rounded-xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white text-xs font-bold transition">تأیید</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- TOAST NOTIFICATION                                                      -->
+  <!-- ======================================================================= -->
+  <div id="toastEl" class="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-[70] pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div id="toastInner" class="px-4 py-2.5 rounded-2xl bg-emeraldDeep-900 dark:bg-slate-100 text-white dark:text-slate-900 text-xs sm:text-sm font-bold shadow-xl border border-amber-300/30 whitespace-nowrap max-w-[92vw] truncate"></div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- APPLICATION JAVASCRIPT                                                  -->
+  <!-- ======================================================================= -->
+  <script>
+    // =========================================================================
+    // 0. GITHUB PAGES DEPLOYMENT, AUDIO FOLDER & CLOUD SYNC CONFIGURATION
+    // =========================================================================
+    // راهنمای میزبانی روی GitHub Pages:
+    // ۱) نام این فایل را هنگام آپلود در مخزن گیت‌هاب دقیقاً index.html (حروف کوچک) بگذارید.
+    // ۲) یک فایل خالی به نام .nojekyll کنار index.html بسازید تا گیت‌هاب
+    //    بدون نیاز به Jekyll سایت را سریع و بدون خطا منتشر کند.
+    // ۳) صوت‌ها از «منتظر» (media.montazer.ir) هستند. هر روز یک پیوند منبع دارد.
+    //    برای پخش داخل خود سایت، لینک مستقیم mp3 هر روز را در AUDIO_DIRECT_URLS
+    //    (بخش ۲ همین فایل) بگذارید. اگر لینک مستقیم نباشد، دکمه‌ی «گوش دادن در سایت منتظر» نمایش داده می‌شود.
+    const GITHUB_AUDIO_CONFIG = {
+      folderPath: './audio/',
+      filePrefix: 'day',
+      fileExtension: '.mp3',
+      autoLoadFromFolder: false,
+    };
+
+    const CLOUD_SYNC_CONFIG = {
+      firebaseDbUrl: 'https://rajab-1448-default-rtdb.asia-southeast1.firebasedatabase.app',
+      nodePrefix: 'rajab1448_users',
+    };
+
+    // تاریخ شروع ۱ رجب ۱۴۴۸ (جمعه ۲۰ آذر ۱۴۰۵ برابر با ۱۱ دسامبر ۲۰۲۶)
+    const RAJAB_START_DATE = new Date(2026, 11, 11);
+    const STORAGE_KEY = 'rajab_moraqebeh_1448_v2';
+    const CLOUD_PREFS_KEY = 'rajab_moraqebeh_1448_cloud_prefs';
+    const VALID_TABS = ['today', 'audio', 'matrix', 'guide', 'stats'];
+    const SPEED_STEPS = [1, 1.25, 1.5, 2];
+
+    // =========================================================================
+    // 1. 30-DAY CALENDAR DATA (RAJAB 1448 AH / AZAR-DEY 1405 SH)
+    // =========================================================================
+    const WEEKDAYS_FA = ['جمعه', 'شنبه', 'یکشنبه', 'دوشنبه', 'سه‌شنبه', 'چهارشنبه', 'پنجشنبه'];
+    const SPECIAL_OCCASIONS = {
+      1: {
+        title: 'آغاز ماه رجب المرجب و ولادت امام محمد باقر (ع)',
+        note: 'غسل اول ماه، روزه اول رجب، زیارت امام حسین (ع) و خواندن نماز اول ماه (۲ رکعت با حمد و ۳۰ بار توحید) سفارش شده است.'
+      },
+      2: {
+        title: 'ولادت باسعادت امام علی النقی الهادی (ع) (به روایتی)',
+        note: 'تجدید عهد با امامت و قرائت زیارت جامعه کبیره.'
+      },
+      3: {
+        title: 'شهادت حضرت امام هادی (ع)',
+        note: 'توسل به امام هادی (ع) و قرائت زیارت ایشان.'
+      },
+      7: {
+        title: 'لیلة الرغائب (اولین شب جمعه در دل ماه رجب)',
+        note: 'روزه روز پنجشنبه و اقامه ۱۲ رکعت نماز لیلة الرغائب بین مغرب و عشا و دعا برای حوائج معنوی.'
+      },
+      10: {
+        title: 'ولادت باسعادت امام محمد تقی الجواد (ع)',
+        note: 'توسل به باب‌المراد امام جواد (ع) و ادای صدقه به نیت ایشان.'
+      },
+      13: {
+        title: 'ولادت امیرالمؤمنین حضرت علی (ع) — آغاز ایام البیض و اعتکاف',
+        note: 'روزه ایام البیض (۱۳، ۱۴ و ۱۵ رجب)، غسل، و دعای مجیر.'
+      },
+      14: {
+        title: 'دومین روز ایام البیض',
+        note: 'ادامه روزه‌داری ایام البیض، استغفار و خلوت با پروردگار.'
+      },
+      15: {
+        title: 'نیمه رجب، پایان ایام البیض، عمل ام‌داوود و وفات حضرت زینب (س)',
+        note: 'غسل، زیارت امام حسین (ع) و اقامه عمل شریف ام‌داوود پس از نماز ظهر برای گشایش امور.'
+      },
+      25: {
+        title: 'شهادت حضرت امام موسی کاظم (ع)',
+        note: 'توسل به باب‌الحوائج و تمرین صبر، کظم غیظ و احسان.'
+      },
+      27: {
+        title: 'عید سعید مبعث پیامبر اکرم (ص)',
+        note: 'غسل، روزه (ثواب بسیار عظیم)، کثرت صلوات، زیارت پیامبر و امیرالمؤمنین (ع) و ۱۲ رکعت نماز روز مبعث.'
+      },
+      30: {
+        title: 'پایان ماه رجب و آماده شدن برای ماه شعبان',
+        note: 'شکرگزاری بر توفیق مراقبه ۳۰ روزه، جمع‌بندی توحیدها و استقبال از ماه پیامبر (شعبان).'
+      }
+    };
+
+    const RAJAB_DAYS = Array.from({ length: 30 }, (_, idx) => {
+      const day = idx + 1;
+      const weekday = WEEKDAYS_FA[idx % 7];
+      const shamsi = day <= 11 ? `${toPersianDigits(19 + day)} آذر ۱۴۰۵` : `${toPersianDigits(day - 11)} دی ۱۴۰۵`;
+      return {
+        day,
+        weekday,
+        shamsi,
+        occasion: SPECIAL_OCCASIONS[day] || null,
+      };
+    });
+
+    // =========================================================================
+    // 2. 30-DAY AUDIO SESSIONS (media.montazer.ir)
+    // =========================================================================
+    // شناسه‌ی صفحه‌ی هر روز در media.montazer.ir  (https://media.montazer.ir/?p=ID)
+    const AUDIO_SOURCE_IDS = {
+      1: 84803, 2: 15760, 3: 15757, 4: 63778, 5: 16023, 6: 15755, 7: 15764, 8: 16016,
+      9: 16009, 10: 16021, 11: 63776, 12: 88907, 13: 16346, 14: 63780, 15: 87465,
+      29: 16019, 30: 65519
+    };
+    // یک صوت مشترک برای روزهای ۱۵ تا ۲۸
+    const SHARED_AUDIO = { id: 18590, from: 15, to: 28 };
+    // لینک مستقیم فایل mp3 هر روز (اختیاری) برای پخش داخل سایت. مثال: 1: 'https://.../day1.mp3'
+    const AUDIO_DIRECT_URLS = {};
+
+    const DAILY_AUDIO = Array.from({ length: 30 }, (_, i) => {
+      const day = i + 1;
+      const inShared = day >= SHARED_AUDIO.from && day <= SHARED_AUDIO.to;
+      const id = AUDIO_SOURCE_IDS[day] || (inShared ? SHARED_AUDIO.id : null);
+      const extraLinks = (day === SHARED_AUDIO.from)
+        ? [{ label: 'صوت مشترک روزهای ۱۵ تا ۲۸', url: `https://media.montazer.ir/?p=${SHARED_AUDIO.id}` }]
+        : [];
+      return {
+        day,
+        title: `جلسه مراقبه روز ${toPersianDigits(day)} رجب`,
+        note: (inShared && !AUDIO_SOURCE_IDS[day]) ? 'این صوت برای روزهای ۱۵ تا ۲۸ مشترک است.' : '',
+        sourceUrl: id ? `https://media.montazer.ir/?p=${id}` : '',
+        extraLinks,
+        audioUrl: AUDIO_DIRECT_URLS[day] || ''
+      };
+    });
+
+    // =========================================================================
+    // 3. DAILY HADITHS & SPIRITUAL SPARKS
+    // =========================================================================
+    const DAILY_HADITHS = [
+      { arabic: 'رَجَبٌ شَهْرُ اللَّهِ الْأَصَبُّ، یَصُبُّ اللَّهُ فِیهِ الرَّحْمَةَ عَلَی عِبَادِهِ صَبّاً.', persian: 'رجب ماه ریزش رحمت خداست؛ خداوند در این ماه رحمت خود را به‌فراوانی بر بندگانش فرو می‌ریزد.', source: 'پیامبر اکرم (ص) — اقبال الاعمال' },
+      { arabic: 'أَکْثِرُوا مِنَ الِاسْتِغْفَارِ فِی شَهْرِ رَجَبٍ، فَإِنَّ لِلَّهِ فِی کُلِّ سَاعَةٍ مِنْهُ عُتَقَاءَ مِنَ النَّارِ.', persian: 'در ماه رجب بسیار استغفار کنید؛ زیرا خداوند در هر ساعت از آن، آزادشدگانی از آتش دارد.', source: 'امام صادق (ع) — امالی صدوق' },
+      { arabic: 'مَنْ حَاسَبَ نَفْسَهُ رَبِحَ، وَ مَنْ غَفَلَ عَنْهَا خَسِرَ.', persian: 'هرکس به حساب نفس خویش برسد سود می‌برد، و هرکس از آن غافل شود زیان می‌بیند.', source: 'امیرالمؤمنین علی (ع) — نهج‌البلاغه' },
+      { arabic: 'الصَّلَاةُ قُرْبَانُ کُلِّ تَقِیٍّ.', persian: 'نماز وسیله تقرب هر انسان پرهیزگار به درگاه خداوند است.', source: 'امیرالمؤمنین علی (ع) — الکافی' },
+      { arabic: 'مَا مِنْ عَبْدٍ یُقْبِلُ بِقَلْبِهِ إِلَی اللَّهِ إِلَّا جَعَلَ اللَّهُ قُلُوبَ الْمُؤْمِنِینَ تَفِدُ إِلَیْهِ بِالْوُدِّ.', persian: 'هیچ بنده‌ای با دل خود به سوی خدا روی نمی‌آورد مگر آنکه خدا دل‌های مؤمنان را با محبت به سوی او متوجه می‌سازد.', source: 'امام صادق (ع) — بحارالانوار' },
+      { arabic: 'الذِّکْرُ یَجْلُو الصَّدَأَ عَنِ الْقُلُوبِ.', persian: 'یاد خداوند زنگار غفلت را از دل‌ها می‌زداید.', source: 'امیرالمؤمنین علی (ع) — غررالحکم' },
+      { arabic: 'إِنَّ اللَّهَ یُحِبُّ الْمُلِحِّینَ فِی الدُّعَاءِ.', persian: 'همانا خداوند بندگانی را که در دعا اصرار و پافشاری می‌ورزند دوست دارد.', source: 'امام باقر (ع) — الکافی' },
+      { arabic: 'الصَّوْمُ جُنَّةٌ مِنَ النَّارِ.', persian: 'روزه سپری استوار در برابر آتش و وسوسه‌های نفس است.', source: 'پیامبر اکرم (ص) — وسائل‌الشیعه' },
+      { arabic: 'قُلْ هُوَ اللَّهُ أَحَدٌ تَعْدِلُ ثُلُثَ الْقُرْآنِ.', persian: 'سوره مبارکه توحید در معرفت و ثواب هم‌سنگ یک‌سوم قرآن است.', source: 'پیامبر اکرم (ص) — تفسیر برهان' },
+      { arabic: 'الْمُؤْمِنُ یَحْتَاجُ إِلَی تَوْفِیقٍ مِنَ اللَّهِ وَ وَاعِظٍ مِنْ نَفْسِهِ.', persian: 'مؤمن نیازمند توفیقی از جانب خدا و واعظی در درون خویش است.', source: 'امام جواد (ع) — تحف‌العقول' },
+    ];
+
+    // =========================================================================
+    // 4. GUIDE DUAS & SUPPLICATIONS
+    // =========================================================================
+    const GUIDE_ITEMS = [
+      {
+        title: 'دعای «یا مَن أَرجوهُ لِکُلِّ خَیر» (پس از هر نماز در ماه رجب)',
+        badge: 'اعمال مشترک هر روز',
+        arabic: 'یَا مَنْ أَرْجُوهُ لِکُلِّ خَیْرٍ، وَ آمَنُ سَخَطَهُ عِنْدَ کُلِّ شَرٍّ، یَا مَنْ یُعْطِی الْکَثِیرَ بِالْقَلِیلِ، یَا مَنْ یُعْطِی مَنْ سَأَلَهُ، یَا مَنْ یُعْطِی مَنْ لَمْ یَسْأَلْهُ وَ مَنْ لَمْ یَعْرِفْهُ تَحَنُّناً مِنْهُ وَ رَحْمَةً، أَعْطِنِی بِمَسْأَلَتِی إِیَّاکَ جَمِیعَ خَیْرِ الدُّنْیَا وَ جَمِیعَ خَیْرِ الْآخِرَةِ، وَ اصْرِفْ عَنِّی بِمَسْأَلَتِی إِیَّاکَ جَمِیعَ شَرِّ الدُّنْیَا وَ شَرِّ الْآخِرَةِ، فَإِنَّهُ غَیْرُ مَنْقُوصٍ مَا أَعْطَیْتَ، وَ زِدْنِی مِنْ فَضْلِکَ یَا کَرِیمُ. یَا ذَا الْجَلَالِ وَ الْإِکْرَامِ، یَا ذَا النَّعْمَاءِ وَ الْجُودِ، یَا ذَا الْمَنِّ وَ الطَّوْلِ، حَرِّمْ شَیْبَتِی عَلَی النَّارِ.',
+        translation: 'ای کسی که او را برای هر خیری امید دارم و از خشمش در هر شری ایمنی می‌جویم؛ ای آن‌که در برابر اندک، بسیار عطا می‌کنی... به حق درخواست من، همه خیر دنیا و آخرت را به من ببخش و همه شر دنیا و آخرت را از من بگردان.'
+      },
+      {
+        title: 'استغفارهای ویژه ماه رجب المرجب',
+        badge: 'اذکار روزانه و صبح و شام',
+        arabic: '۱) أَسْتَغْفِرُ اللَّهَ وَ أَسْأَلُهُ التَّوْبَةَ (بسیار در طول روز)\n۲) أَسْتَغْفِرُ اللَّهَ الَّذِی لَا إِلَهَ إِلَّا هُوَ وَحْدَهُ لَا شَرِیکَ لَهُ وَ أَتُوبُ إِلَیْهِ (۱۰۰ مرتبه و در پایان صدقه داده شود)\n۳) أَسْتَغْفِرُ اللَّهَ وَ أَتُوبُ إِلَیْهِ (۷۰ مرتبه صبح و ۷۰ مرتبه شب؛ پس از اتمام دست‌ها را بالا برده و بگویید: اللَّهُمَّ اغْفِرْ لِی وَ تُبْ عَلَیَّ)',
+        translation: 'آمرزش می‌طلبم از خداوندی که معبودی جز او نیست، یگانه و بی‌شریک است و به سوی او بازمی‌گردم. خدایا مرا بیامرز و توبه‌ام را بپذیر.'
+      },
+      {
+        title: 'دعای هر روز ماه رجب (روایت امام سجاد علیه السلام)',
+        badge: 'مفاتیح‌الجنان',
+        arabic: 'یَا مَنْ یَمْلِکُ حَوَائِجَ السَّائِلِینَ، وَ یَعْلَمُ ضَمِیرَ الصَّامِتِینَ، لِکُلِّ مَسْأَلَةٍ مِنْکَ سَمْعٌ حَاضِرٌ وَ جَوَابٌ عَتِیدٌ، اللَّهُمَّ وَ مَوَاعِیدُکَ الصَّادِقَةُ، وَ أَیَادِیکَ الْفَاضِلَةُ، وَ رَحْمَتُکَ الْوَاسِعَةُ، فَأَسْأَلُکَ أَنْ تُصَلِّیَ عَلَی مُحَمَّدٍ وَ آلِ مُحَمَّدٍ، وَ أَنْ تَقْضِیَ حَوَائِجِی لِلدُّنْیَا وَ الْآخِرَةِ، إِنَّکَ عَلَی کُلِّ شَیْءٍ قَدِیرٌ.',
+        translation: 'ای کسی که مالک حاجت‌های درخواست‌کنندگانی و از راز دل خاموشان آگاهی؛ از تو می‌خواهم بر محمد و آل محمد درود فرستی و حاجت‌های دنیا و آخرت مرا برآورده سازی.'
+      },
+      {
+        title: 'راهنمای ختم سوره توحید در ماه رجب (۱٬۰۰۰ تایی و ۱۰٬۰۰۰ تایی)',
+        badge: 'برنامه ۳۰ روزه',
+        arabic: 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِیمِ ۝ قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ یَلِدْ وَلَمْ یُولَدْ ۝ وَلَمْ یَکُن لَّهُ کُفُوًا أَحَدٌ',
+        translation: 'در روایات بر قرائت ۱٬۰۰۰ مرتبه یا ۱۰٬۰۰۰ مرتبه سوره توحید در طول ماه رجب ثواب عظیمی بیان شده است. با انتخاب طرح ۱٬۰۰۰ تایی (روزانه ۳۴ مرتبه) یا طرح ۱۰٬۰۰۰ تایی (روزانه ۳۳۴ مرتبه) در بالای صفحه «مراقبه امروز»، سیستم به‌صورت خودکار سهم روزانه و جمع کل ماه شما را محاسبه می‌کند.'
+      }
+    ];
+
+    // =========================================================================
+    // 5. APPLICATION STATE & STORAGE MANAGEMENT
+    // =========================================================================
+    function createEmptyDayData() {
+      return {
+        prayers: { fajr: false, dhuhr: false, asr: false, maghrib: false, isha: false },
+        duaYaManArjuhu: false,
+        quran: false,
+        sadaqah: false,
+        fasting: false,
+        specialDeed: false,
+        istighfar1: 0,      // استغفرالله و اسئله التوبه (هدف ۱۰۰)
+        istighfar2: 0,      // استغفرالله الذی لا اله الا هو... (هدف ۱۰۰)
+        tahlil: 0,          // لا اله الا الله (هدف ۳۴ برای ۱۰۰۰ تایی ماه)
+        tawhid: 0,          // سوره توحید (هدف ۳۴ یا ۳۳۴)
+        salawat: 0,         // صلوات (هدف ۱۰۰)
+        morningIstighfar: 0,// ۷۰ بار صبح
+        eveningIstighfar: 0,// ۷۰ بار شب
+        note: ''
+      };
+    }
+
+    let state = {
+      version: 2,
+      selectedDay: 1,
+      tawhidPlan: 1000, // 1000 or 10000
+      theme: 'light',
+      tasbihSound: true,
+      playbackSpeed: 1,
+      days: {},           // { "1": { ... }, ... }
+      audioListened: {},  // { "1": true }
+      audioPositions: {}, // { "1": 45.2 }
+      updatedAt: Date.now(),
+    };
+
+    let cloudPrefs = {
+      user: '',
+      pin: '',
+      autoSync: false,
+      customFirebaseUrl: '',
+      lastCloudSyncAt: null,
+    };
+
+    let currentActiveTab = 'today';
+    let hadithCollapsed = false;
+    let activeCounterCtx = null;
+    let isAudioPlaying = false;
+    let loadedAudioDay = null;
+    let audioStatusMsg = '';
+    let pendingConfirmAction = null;
+    let autoSyncTimer = null;
+    let toastTimer = null;
+    let noteSaveTimer = null;
+
+    // =========================================================================
+    // 6. UTILITY FUNCTIONS (PERSIAN DIGITS, TIME, CLIPBOARD, TOAST, AUDIO BEEP)
+    // =========================================================================
+    function toPersianDigits(input) {
+      const faDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      return String(input).replace(/\d/g, d => faDigits[Number(d)]);
+    }
+
+    function formatNumberFa(num) {
+      return toPersianDigits(Number(num || 0).toLocaleString('en-US')).replace(/,/g, '٬');
+    }
+
+    function formatTimeSec(sec) {
+      if (!isFinite(sec) || sec < 0) return '۰۰:۰۰';
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${toPersianDigits(String(m).padStart(2, '0'))}:${toPersianDigits(String(s).padStart(2, '0'))}`;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toastEl');
+      const inner = document.getElementById('toastInner');
+      if (!el || !inner) return;
+      inner.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-3');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove('opacity-100', 'translate-y-0');
+        el.classList.add('opacity-0', 'translate-y-3');
+      }, 2800);
+    }
+
+    // Safe clipboard helper compatible with iFrames & GitHub Pages
+    function copyTextSafe(text, successMsg) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        const ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        if (ok) {
+          showToast(successMsg || 'کپی شد.');
+          return true;
+        }
+      } catch (e) { console.error(e); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg || 'کپی شد.')).catch(() => {
+          showToast('امکان کپی خودکار نبود؛ لطفاً متن را دستی کپی کنید.');
+        });
+        return true;
+      }
+      showToast('امکان کپی خودکار نبود؛ لطفاً متن را دستی کپی کنید.');
+      return false;
+    }
+
+    // Subtle Web Audio click for Tasbih counter (no external audio URLs)
+    let audioCtx = null;
+    function playSoftTasbihClick() {
+      if (!state.tasbihSound) return;
+      try {
+        if (navigator.vibrate) navigator.vibrate(12);
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return;
+        if (!audioCtx) audioCtx = new Ctx();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(520, audioCtx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(240, audioCtx.currentTime + 0.045);
+        gain.gain.setValueAtTime(0.06, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.045);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.05);
+      } catch (e) { /* Ignore audio context restrictions */ }
+    }
+
+    function getDayData(day) {
+      const key = String(day);
+      if (!state.days[key]) {
+        state.days[key] = createEmptyDayData();
+      } else {
+        const base = createEmptyDayData();
+        state.days[key] = {
+          ...base,
+          ...state.days[key],
+          prayers: { ...base.prayers, ...(state.days[key].prayers || {}) },
+        };
+      }
+      return state.days[key];
+    }
+
+    function getTawhidDailyGoal() {
+      return state.tawhidPlan === 10000 ? 334 : 34;
+    }
+
+    function getAutoRajabDay() {
+      const now = new Date();
+      const todayMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const startMidnight = new Date(RAJAB_START_DATE.getFullYear(), RAJAB_START_DATE.getMonth(), RAJAB_START_DATE.getDate());
+      const diffDays = Math.floor((todayMidnight - startMidnight) / 86400000) + 1;
+      return (diffDays >= 1 && diffDays <= 30) ? diffDays : null;
+    }
+
+    // =========================================================================
+    // 7. PERSISTENCE (LOCALSTORAGE + URL HASH)
+    // =========================================================================
+    function saveState(skipCloudSchedule = false) {
+      state.updatedAt = Date.now();
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        console.error('LocalStorage save error:', e);
+      }
+      updateSyncStatusUI();
+      if (!skipCloudSchedule && cloudPrefs.autoSync && isCloudConfigured() && cloudPrefs.user && cloudPrefs.pin) {
+        clearTimeout(autoSyncTimer);
+        autoSyncTimer = setTimeout(() => {
+          cloudSyncUpload(true);
+        }, 3000);
+      }
+    }
+
+    function saveCloudPrefs() {
+      try {
+        localStorage.setItem(CLOUD_PREFS_KEY, JSON.stringify(cloudPrefs));
+      } catch (e) { console.error(e); }
+      updateSyncStatusUI();
+    }
+
+    function loadCloudPrefs() {
+      try {
+        const raw = localStorage.getItem(CLOUD_PREFS_KEY);
+        if (raw) {
+          cloudPrefs = { ...cloudPrefs, ...JSON.parse(raw) };
+        }
+      } catch (e) { console.error(e); }
+    }
+
+    function updateUrlHash(day, tab) {
+      try {
+        const nextHash = `#day=${day}&tab=${tab}`;
+        if (window.location.hash !== nextHash && !window.location.hash.startsWith('#restore=')) {
+          history.replaceState(null, '', nextHash);
+        }
+      } catch (e) { /* Ignore restricted iframe/file:// history errors */ }
+    }
+
+    function readUrlHash() {
+      try {
+        const raw = (window.location.hash || '').replace(/^#/, '');
+        if (!raw) return { day: null, tab: null, restore: null };
+        const params = new URLSearchParams(raw);
+        const dayNum = parseInt(params.get('day'), 10);
+        const tabVal = params.get('tab');
+        const restoreVal = params.get('restore');
+        return {
+          day: (dayNum >= 1 && dayNum <= 30) ? dayNum : null,
+          tab: VALID_TABS.includes(tabVal) ? tabVal : null,
+          restore: restoreVal || null,
+        };
+      } catch (e) {
+        return { day: null, tab: null, restore: null };
+      }
+    }
+
+    function loadState() {
+      loadCloudPrefs();
+      let hasSavedData = false;
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state = { ...state, ...parsed };
+          hasSavedData = true;
+        }
+      } catch (e) { console.error(e); }
+
+      const hashInfo = readUrlHash();
+      if (hashInfo.day) {
+        state.selectedDay = hashInfo.day;
+      } else if (!hasSavedData) {
+        const autoDay = getAutoRajabDay();
+        if (autoDay) state.selectedDay = autoDay;
+      }
+      if (hashInfo.tab) {
+        currentActiveTab = hashInfo.tab;
+      }
+
+      applyTheme();
+
+      if (hashInfo.restore) {
+        setTimeout(() => {
+          promptRestoreFromPayloadString(decodeURIComponent(hashInfo.restore), 'لینک بازیابی');
+          try { history.replaceState(null, '', `#day=${state.selectedDay}&tab=${currentActiveTab}`); } catch (e) {}
+        }, 400);
+      }
+    }
+
+    // =========================================================================
+    // 8. THEME & NAVIGATION
+    // =========================================================================
+    function applyTheme() {
+      const isDark = state.theme === 'dark';
+      document.documentElement.classList.toggle('dark', isDark);
+      const sun = document.getElementById('iconSun');
+      const moon = document.getElementById('iconMoon');
+      if (sun && moon) {
+        sun.classList.toggle('hidden', !isDark);
+        moon.classList.toggle('hidden', isDark);
+      }
+    }
+
+    function toggleTheme() {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      applyTheme();
+      saveState(true);
+    }
+
+    function switchTab(tabName) {
+      if (!VALID_TABS.includes(tabName)) tabName = 'today';
+      currentActiveTab = tabName;
+      updateUrlHash(state.selectedDay, currentActiveTab);
+
+      document.querySelectorAll('.tab-panel').forEach(el => el.classList.add('hidden'));
+      const activePanel = document.getElementById(`tab-${tabName}`);
+      if (activePanel) activePanel.classList.remove('hidden');
+
+      document.querySelectorAll('.nav-tab-btn').forEach(btn => {
+        const isActive = btn.dataset.tab === tabName;
+        btn.className = isActive
+          ? 'nav-tab-btn flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition flex items-center justify-center gap-2 bg-white text-emeraldDeep-800 shadow-sm'
+          : 'nav-tab-btn flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition flex items-center justify-center gap-2 text-emerald-100 hover:bg-white/10';
+      });
+
+      document.querySelectorAll('.mobile-tab-btn').forEach(btn => {
+        const isActive = btn.dataset.tab === tabName;
+        btn.className = isActive
+          ? 'mobile-tab-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-bold transition bg-emerald-100/80 dark:bg-emerald-900/50 text-emeraldDeep-800 dark:text-emerald-300'
+          : 'mobile-tab-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-bold transition text-slate-500 dark:text-slate-400';
+      });
+
+      if (tabName === 'today') renderToday();
+      else if (tabName === 'audio') renderAudioTab();
+      else if (tabName === 'matrix') renderMatrix();
+      else if (tabName === 'guide') renderGuide();
+      else if (tabName === 'stats') renderStats();
+    }
+
+    function selectDay(day) {
+      state.selectedDay = Math.max(1, Math.min(30, day));
+      syncAudioSourceForDay(state.selectedDay);
+      updateUrlHash(state.selectedDay, currentActiveTab);
+      saveState(true);
+      renderToday();
+      if (currentActiveTab === 'audio') renderAudioTab();
+    }
+
+    function changeDay(delta) {
+      selectDay(state.selectedDay + delta);
+    }
+
+    function jumpToRealToday() {
+      const autoDay = getAutoRajabDay();
+      if (autoDay) {
+        selectDay(autoDay);
+        showToast(`نمایش مراقبه امروز (${toPersianDigits(autoDay)} رجب)`);
+      }
+    }
+
+    function copyDayDirectLink() {
+      const base = `${window.location.origin}${window.location.pathname}`;
+      const directUrl = `${base}#day=${state.selectedDay}&tab=${currentActiveTab}`;
+      copyTextSafe(directUrl, `لینک مستقیم روز ${toPersianDigits(state.selectedDay)} رجب کپی شد.`);
+    }
+
+    function setTawhidPlan(plan) {
+      state.tawhidPlan = plan === 10000 ? 10000 : 1000;
+      saveState();
+      renderToday();
+      if (currentActiveTab === 'stats') renderStats();
+      showToast(`طرح تلاوت سوره توحید روی ${formatNumberFa(state.tawhidPlan)} مرتبه تنظیم شد.`);
+    }
+
+    // =========================================================================
+    // 9. DAILY PROGRESS CALCULATION
+    // =========================================================================
+    function computeDayCompletionPercent(day) {
+      const d = getDayData(day);
+      const tawhidGoal = getTawhidDailyGoal();
+      let points = 0;
+      const totalWeights = 10;
+
+      const prayersDone = Object.values(d.prayers).filter(Boolean).length;
+      points += (prayersDone / 5) * 2;
+
+      if (d.duaYaManArjuhu) points += 0.5;
+      if (d.quran) points += 0.5;
+      if (d.sadaqah) points += 0.5;
+      if (state.audioListened[day]) points += 0.5;
+
+      points += Math.min(1, (d.istighfar1 || 0) / 100);
+      points += Math.min(1, (d.istighfar2 || 0) / 100);
+      points += Math.min(1, (d.tahlil || 0) / 34);
+      points += Math.min(1, (d.tawhid || 0) / tawhidGoal);
+      points += Math.min(1, (d.salawat || 0) / 100);
+
+      points += Math.min(0.5, (d.morningIstighfar || 0) / 70 * 0.5);
+      points += Math.min(0.5, (d.eveningIstighfar || 0) / 70 * 0.5);
+
+      return Math.min(100, Math.round((points / totalWeights) * 100));
+    }
+
+    function computeMonthlyTotals() {
+      let totalTawhid = 0;
+      let totalIstighfar = 0;
+      let totalTahlil = 0;
+      let totalSalawat = 0;
+      let fastingDays = 0;
+      let prayersTotal = 0;
+      let activeDays = 0;
+      let audioCount = 0;
+      let sumPct = 0;
+
+      for (let i = 1; i <= 30; i++) {
+        const d = getDayData(i);
+        const pct = computeDayCompletionPercent(i);
+        sumPct += pct;
+        if (pct > 0 || d.fasting || (d.note && d.note.trim())) activeDays++;
+        totalTawhid += Number(d.tawhid || 0);
+        totalIstighfar += Number(d.istighfar1 || 0) + Number(d.istighfar2 || 0) + Number(d.morningIstighfar || 0) + Number(d.eveningIstighfar || 0);
+        totalTahlil += Number(d.tahlil || 0);
+        totalSalawat += Number(d.salawat || 0);
+        if (d.fasting) fastingDays++;
+        prayersTotal += Object.values(d.prayers).filter(Boolean).length;
+        if (state.audioListened[i]) audioCount++;
+      }
+
+      return {
+        totalTawhid,
+        totalIstighfar,
+        totalTahlil,
+        totalSalawat,
+        fastingDays,
+        prayersTotal,
+        activeDays,
+        audioCount,
+        avgPct: Math.round(sumPct / 30),
+      };
+    }
+
+    // =========================================================================
+    // 10. RENDER TODAY TAB
+    // =========================================================================
+    function renderToday() {
+      const dayObj = RAJAB_DAYS[state.selectedDay - 1] || RAJAB_DAYS[0];
+      const d = getDayData(dayObj.day);
+      const pct = computeDayCompletionPercent(dayObj.day);
+
+      document.getElementById('selectedDayTitle').textContent = `${toPersianDigits(dayObj.day)} رجب المرجب`;
+      document.getElementById('selectedDayShamsi').textContent = `${dayObj.weekday} ${dayObj.shamsi}`;
+      document.getElementById('dayProgressBadge').textContent = `${toPersianDigits(pct)}٪`;
+      document.getElementById('dayProgressBar').style.width = `${pct}%`;
+
+      const autoToday = getAutoRajabDay();
+      const jumpBtn = document.getElementById('jumpTodayBtn');
+      if (jumpBtn) {
+        jumpBtn.classList.toggle('hidden', !(autoToday && autoToday !== dayObj.day));
+      }
+
+      const btn1k = document.getElementById('plan-1000');
+      const btn10k = document.getElementById('plan-10000');
+      const activeCls = 'px-2.5 py-1.5 rounded-xl text-xs font-bold transition bg-emeraldDeep-700 text-white shadow-sm';
+      const idleCls = 'px-2.5 py-1.5 rounded-xl text-xs font-bold transition text-slate-600 dark:text-slate-300 hover:bg-white/70 dark:hover:bg-slate-700';
+      btn1k.className = state.tawhidPlan === 1000 ? activeCls : idleCls;
+      btn10k.className = state.tawhidPlan === 10000 ? activeCls : idleCls;
+
+      const occBox = document.getElementById('dayOccasionBox');
+      if (dayObj.occasion) {
+        occBox.classList.remove('hidden');
+        document.getElementById('dayOccasionTitle').textContent = dayObj.occasion.title;
+        document.getElementById('dayOccasionNote').textContent = dayObj.occasion.note;
+      } else {
+        occBox.classList.add('hidden');
+      }
+
+      const hadith = DAILY_HADITHS[(dayObj.day - 1) % DAILY_HADITHS.length];
+      document.getElementById('hadithArabic').textContent = hadith.arabic;
+      document.getElementById('hadithPersian').textContent = hadith.persian;
+      document.getElementById('hadithSource').textContent = hadith.source;
+      document.getElementById('hadithBody').classList.toggle('hidden', hadithCollapsed);
+      document.getElementById('hadithCollapseBtn').textContent = hadithCollapsed ? 'نمایش' : 'جمع کردن';
+
+      document.getElementById('todayAudioContainer').innerHTML = buildCustomPlayerHtml(dayObj.day, true);
+
+      const prayerDefs = [
+        { key: 'fajr', label: 'صبح' },
+        { key: 'dhuhr', label: 'ظهر' },
+        { key: 'asr', label: 'عصر' },
+        { key: 'maghrib', label: 'مغرب' },
+        { key: 'isha', label: 'عشا' },
+      ];
+      const prayersDoneCount = prayerDefs.filter(p => d.prayers[p.key]).length;
+      document.getElementById('prayersCountBadge').textContent = `${toPersianDigits(prayersDoneCount)} از ۵`;
+      document.getElementById('prayersGrid').innerHTML = prayerDefs.map(p => {
+        const checked = !!d.prayers[p.key];
+        return `
+          <button onclick="togglePrayer('${p.key}')" class="py-3 px-1 rounded-2xl border text-xs sm:text-sm font-bold transition flex flex-col items-center justify-center gap-1 active:scale-95 ${
+            checked
+              ? 'bg-emeraldDeep-700 text-white border-emeraldDeep-700 shadow-sm'
+              : 'bg-cream-50 dark:bg-slate-900/70 text-slate-700 dark:text-slate-300 border-emerald-900/10 dark:border-slate-700 hover:border-emerald-500/50'
+          }">
+            <span>${checked ? '✓' : '○'}</span>
+            <span>${p.label}</span>
+          </button>
+        `;
+      }).join('');
+
+      const tawhidGoal = getTawhidDailyGoal();
+      const totals = computeMonthlyTotals();
+
+      const counterDeeds = [
+        {
+          field: 'istighfar1',
+          title: 'استغفار ویژه رجب',
+          arabic: 'أَسْتَغْفِرُ اللَّهَ وَ أَسْأَلُهُ التَّوْبَةَ',
+          goal: 100,
+          subtitle: 'ذکر اصلی ماه رجب (هدف پیشنهادی روزانه: ۱۰۰ مرتبه)',
+        },
+        {
+          field: 'istighfar2',
+          title: 'استغفار صدتایی و صدقه',
+          arabic: 'أَسْتَغْفِرُ اللَّهَ الَّذِی لَا إِلَهَ إِلَّا هُوَ وَحْدَهُ لَا شَرِیکَ لَهُ وَ أَتُوبُ إِلَیْهِ',
+          goal: 100,
+          subtitle: '۱۰۰ مرتبه در روز و ختم آن به صدقه',
+        },
+        {
+          field: 'tawhid',
+          title: `تلاوت سوره مبارکه توحید (طرح ${formatNumberFa(state.tawhidPlan)} تایی)`,
+          arabic: 'قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ یَلِدْ وَلَمْ یُولَدْ ۝ وَلَمْ یَکُن لَّهُ کُفُوًا أَحَدٌ',
+          goal: tawhidGoal,
+          subtitle: `سهم امروز: ${formatNumberFa(tawhidGoal)} مرتبه | جمع کل ماه تاکنون: ${formatNumberFa(totals.totalTawhid)} از ${formatNumberFa(state.tawhidPlan)}`,
+        },
+        {
+          field: 'tahlil',
+          title: 'ذکر تهلیل (ختم ۱٬۰۰۰ تایی ماه)',
+          arabic: 'لَا إِلَهَ إِلَّا اللَّهُ',
+          goal: 34,
+          subtitle: `سهم امروز: ۳۴ مرتبه | جمع کل ماه: ${formatNumberFa(totals.totalTahlil)} از ۱٬۰۰۰`,
+        },
+        {
+          field: 'salawat',
+          title: 'صلوات بر محمد و آل محمد (ص)',
+          arabic: 'اللَّهُمَّ صَلِّ عَلَی مُحَمَّدٍ وَ آلِ مُحَمَّدٍ وَ عَجِّلْ فَرَجَهُمْ',
+          goal: 100,
+          subtitle: 'هدیه به محضر اهل‌بیت (ع) و تعجیل در فرج',
+        },
+      ];
+
+      const checkboxDeeds = [
+        { field: 'duaYaManArjuhu', title: 'دعای «یا مَن أَرجوهُ لِکُلِّ خَیر» پس از نمازها', subtitle: 'متن کامل در بخش «متن اعمال» موجود است', icon: '🤲' },
+        { field: 'quran', title: 'تلاوت روزانه قرآن کریم', subtitle: 'حداقل یک صفحه همراه با تدبر', icon: '📖' },
+        { field: 'sadaqah', title: 'صدقه و انفاق روزانه', subtitle: 'هرچند اندک، برای سلامتی امام زمان (عج) و دفع بلا', icon: '🪙' },
+        { field: 'fasting', title: dayObj.day >= 13 && dayObj.day <= 15 ? 'روزه مستحبی (ایام البیض ✨)' : 'روزه مستحبی ماه رجب', subtitle: 'در صورت استطاعت بدنی و توفیق', icon: '🌙' },
+      ];
+
+      if (dayObj.occasion) {
+        checkboxDeeds.push({
+          field: 'specialDeed',
+          title: `اعمال ویژه: ${dayObj.occasion.title}`,
+          subtitle: dayObj.occasion.note,
+          icon: '⭐',
+        });
+      }
+
+      const countersHtml = counterDeeds.map(item => {
+        const val = Number(d[item.field] || 0);
+        const itemPct = Math.min(100, Math.round((val / item.goal) * 100));
+        const done = val >= item.goal;
+        return `
+          <div class="rounded-2xl p-3.5 sm:p-4 border transition ${
+            done
+              ? 'bg-emerald-50/75 dark:bg-emerald-950/25 border-emerald-400/50 dark:border-emerald-700/50'
+              : 'bg-cream-50 dark:bg-slate-900/60 border-emerald-900/10 dark:border-slate-800'
+          }">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="space-y-1">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <h4 class="font-bold text-sm text-slate-800 dark:text-slate-100">${item.title}</h4>
+                  ${done ? '<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-600 text-white">تکمیل شد ✓</span>' : ''}
+                </div>
+                <p class="font-arabic text-sm sm:text-base text-emeraldDeep-800 dark:text-amber-200/95 leading-relaxed">${item.arabic}</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">${item.subtitle}</p>
+              </div>
+
+              <div class="flex items-center justify-between sm:justify-end gap-2 shrink-0">
+                <div class="text-center px-2.5 py-1 rounded-xl bg-white dark:bg-slate-800 border border-emerald-900/10 dark:border-slate-700 min-w-[74px]">
+                  <div class="text-sm font-extrabold text-emeraldDeep-700 dark:text-emerald-300">${formatNumberFa(val)}</div>
+                  <div class="text-[10px] text-slate-400">از ${formatNumberFa(item.goal)}</div>
+                </div>
+
+                <button onclick="adjustDeedCounter('${item.field}', 1)" class="w-10 h-10 rounded-xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white font-bold text-lg flex items-center justify-center transition active:scale-95" title="افزودن ۱">+</button>
+                <button onclick="openTasbihModal('${item.field}', '${escapeQuotes(item.title)}', '${escapeQuotes(item.arabic)}', ${item.goal})" class="px-3 h-10 rounded-xl bg-amber-100 hover:bg-amber-200 dark:bg-amber-900/40 dark:hover:bg-amber-900/60 text-amber-900 dark:text-amber-200 text-xs font-bold transition active:scale-95">
+                  📿 ذکرشمار
+                </button>
+              </div>
+            </div>
+
+            <div class="w-full h-1.5 bg-cream-200 dark:bg-slate-800 rounded-full overflow-hidden mt-3">
+              <div class="h-full ${done ? 'bg-emerald-500' : 'bg-amber-400'} rounded-full transition-all duration-300" style="width: ${itemPct}%"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const checkboxesHtml = `
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+          ${checkboxDeeds.map(item => {
+            const checked = !!d[item.field];
+            return `
+              <button onclick="toggleDeedCheckbox('${item.field}')" class="text-right p-3.5 rounded-2xl border transition flex items-start gap-3 active:scale-[0.99] ${
+                checked
+                  ? 'bg-emerald-50/85 dark:bg-emerald-950/30 border-emerald-400/60 dark:border-emerald-700/60'
+                  : 'bg-cream-50 dark:bg-slate-900/60 border-emerald-900/10 dark:border-slate-800 hover:border-emerald-500/40'
+              }">
+                <div class="w-6 h-6 mt-0.5 rounded-lg flex items-center justify-center shrink-0 text-xs font-bold border ${
+                  checked
+                    ? 'bg-emeraldDeep-700 border-emeraldDeep-700 text-white'
+                    : 'bg-white dark:bg-slate-800 border-slate-300 dark:border-slate-600 text-transparent'
+                }">✓</div>
+                <div class="min-w-0">
+                  <div class="font-bold text-xs sm:text-sm text-slate-800 dark:text-slate-100">${item.icon} ${item.title}</div>
+                  <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 leading-relaxed">${item.subtitle}</div>
+                </div>
+              </button>
+            `;
+          }).join('')}
+        </div>
+      `;
+
+      document.getElementById('dailyDeedsList').innerHTML = countersHtml + checkboxesHtml;
+
+      renderMorningEvening();
+
+      const noteEl = document.getElementById('dailyNoteInput');
+      if (noteEl && noteEl.value !== (d.note || '')) {
+        noteEl.value = d.note || '';
+      }
+    }
+
+    function renderMorningEvening() {
+      const d = getDayData(state.selectedDay);
+      const items = [
+        { field: 'morningIstighfar', label: '۷۰ مرتبه صبح', icon: '☀️', val: Number(d.morningIstighfar || 0) },
+        { field: 'eveningIstighfar', label: '۷۰ مرتبه شامگاه', icon: '🌙', val: Number(d.eveningIstighfar || 0) },
+      ];
+      document.getElementById('morningEveningGrid').innerHTML = items.map(it => {
+        const done = it.val >= 70;
+        const pct = Math.min(100, Math.round((it.val / 70) * 100));
+        return `
+          <div class="rounded-2xl p-3.5 border ${
+            done
+              ? 'bg-emerald-50/75 dark:bg-emerald-950/25 border-emerald-400/50 dark:border-emerald-700/50'
+              : 'bg-cream-50 dark:bg-slate-900/60 border-emerald-900/10 dark:border-slate-800'
+          }">
+            <div class="flex items-center justify-between gap-2">
+              <div class="font-bold text-sm text-slate-800 dark:text-slate-100">${it.icon} ${it.label}</div>
+              <div class="text-xs font-extrabold text-emeraldDeep-700 dark:text-emerald-300">${formatNumberFa(it.val)} از ۷۰</div>
+            </div>
+            <div class="w-full h-1.5 bg-cream-200 dark:bg-slate-800 rounded-full overflow-hidden my-2.5">
+              <div class="h-full ${done ? 'bg-emerald-500' : 'bg-indigo-400'} rounded-full transition-all" style="width: ${pct}%"></div>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="adjustDeedCounter('${it.field}', 1)" class="flex-1 py-2 rounded-xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white text-xs font-bold transition">+۱</button>
+              <button onclick="openTasbihModal('${it.field}', 'استغفار ${it.label}', 'أَسْتَغْفِرُ اللَّهَ وَ أَتُوبُ إِلَیْهِ', 70)" class="flex-1 py-2 rounded-xl bg-indigo-100 dark:bg-indigo-900/50 hover:bg-indigo-200 dark:hover:bg-indigo-900 text-indigo-900 dark:text-indigo-200 text-xs font-bold transition">📿 ذکرشمار</button>
+              <button onclick="setDeedCounterValue('${it.field}', 70)" class="px-3 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-600 dark:text-slate-300 hover:bg-emerald-50 transition">تکمیل</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function escapeQuotes(str) {
+      return String(str).replace(/'/g, "\\'").replace(/"/g, '&quot;');
+    }
+
+    // =========================================================================
+    // 11. DEED INTERACTIONS & FULL-SCREEN TASBIH MODAL
+    // =========================================================================
+    function togglePrayer(prayerKey) {
+      const d = getDayData(state.selectedDay);
+      d.prayers[prayerKey] = !d.prayers[prayerKey];
+      saveState();
+      renderToday();
+    }
+
+    function toggleDeedCheckbox(field) {
+      const d = getDayData(state.selectedDay);
+      d[field] = !d[field];
+      saveState();
+      renderToday();
+    }
+
+    function adjustDeedCounter(field, delta) {
+      const d = getDayData(state.selectedDay);
+      d[field] = Math.max(0, Number(d[field] || 0) + delta);
+      playSoftTasbihClick();
+      saveState();
+      renderToday();
+    }
+
+    function setDeedCounterValue(field, val) {
+      const d = getDayData(state.selectedDay);
+      d[field] = Math.max(0, Number(val || 0));
+      saveState();
+      renderToday();
+      showToast('ذکر ثبت و تکمیل شد.');
+    }
+
+    function handleNoteInput(val) {
+      const d = getDayData(state.selectedDay);
+      d.note = val;
+      clearTimeout(noteSaveTimer);
+      noteSaveTimer = setTimeout(() => {
+        saveState();
+        const ind = document.getElementById('noteSavedIndicator');
+        if (ind) {
+          ind.classList.remove('opacity-0');
+          setTimeout(() => ind.classList.add('opacity-0'), 1600);
+        }
+      }, 450);
+    }
+
+    function toggleHadithCollapse() {
+      hadithCollapsed = !hadithCollapsed;
+      renderToday();
+    }
+
+    function copyDailyHadith() {
+      const h = DAILY_HADITHS[(state.selectedDay - 1) % DAILY_HADITHS.length];
+      copyTextSafe(`${h.arabic}\n${h.persian}\n(${h.source})`, 'حدیث روز کپی شد.');
+    }
+
+    function openTasbihModal(field, title, arabic, goal) {
+      activeCounterCtx = { field, title, arabic, goal };
+      document.getElementById('tasbihTitle').textContent = title;
+      document.getElementById('tasbihSubtitle').textContent = `روز ${toPersianDigits(state.selectedDay)} رجب المرجب`;
+      document.getElementById('tasbihArabic').textContent = arabic;
+      document.getElementById('tasbihSoundToggle').checked = !!state.tasbihSound;
+      updateTasbihModalUI();
+      document.getElementById('tasbihModal').classList.remove('hidden');
+    }
+
+    function closeTasbihModal() {
+      document.getElementById('tasbihModal').classList.add('hidden');
+      activeCounterCtx = null;
+      renderToday();
+    }
+
+    function updateTasbihModalUI() {
+      if (!activeCounterCtx) return;
+      const d = getDayData(state.selectedDay);
+      const val = Number(d[activeCounterCtx.field] || 0);
+      const pct = Math.min(100, Math.round((val / activeCounterCtx.goal) * 100));
+      document.getElementById('tasbihCountDisplay').textContent = formatNumberFa(val);
+      document.getElementById('tasbihTargetDisplay').textContent = `از ${formatNumberFa(activeCounterCtx.goal)}`;
+      document.getElementById('tasbihProgressBar').style.width = `${pct}%`;
+    }
+
+    function incrementActiveCounter(delta) {
+      if (!activeCounterCtx) return;
+      const d = getDayData(state.selectedDay);
+      const prev = Number(d[activeCounterCtx.field] || 0);
+      const next = Math.max(0, prev + delta);
+      d[activeCounterCtx.field] = next;
+      if (delta > 0) playSoftTasbihClick();
+      saveState();
+      updateTasbihModalUI();
+      if (prev < activeCounterCtx.goal && next >= activeCounterCtx.goal) {
+        showToast(`ماشاءالله! هدف ${formatNumberFa(activeCounterCtx.goal)} مرتبه تکمیل شد.`);
+      }
+    }
+
+    function completeActiveCounter() {
+      if (!activeCounterCtx) return;
+      const d = getDayData(state.selectedDay);
+      d[activeCounterCtx.field] = Math.max(Number(d[activeCounterCtx.field] || 0), activeCounterCtx.goal);
+      playSoftTasbihClick();
+      saveState();
+      updateTasbihModalUI();
+      showToast('هدف امروز این ذکر تکمیل شد.');
+    }
+
+    function resetActiveCounter() {
+      if (!activeCounterCtx) return;
+      const d = getDayData(state.selectedDay);
+      d[activeCounterCtx.field] = 0;
+      saveState();
+      updateTasbihModalUI();
+    }
+
+    function toggleTasbihSound(checked) {
+      state.tasbihSound = !!checked;
+      saveState(true);
+    }
+
+    // =========================================================================
+    // 12. AUDIO PLAYER ENGINE (GITHUB PAGES ./audio/dayXX.mp3 COMPATIBLE)
+    // =========================================================================
+    function getAudioEl() {
+      return document.getElementById('globalAudioPlayer');
+    }
+
+    function getSession(day) {
+      return DAILY_AUDIO[day - 1] || DAILY_AUDIO[0];
+    }
+
+    function resolveSessionAudioUrl(session) {
+      if (session.audioUrl && session.audioUrl.trim()) {
+        return session.audioUrl.trim();
+      }
+      if (GITHUB_AUDIO_CONFIG.autoLoadFromFolder) {
+        const padded = String(session.day).padStart(2, '0');
+        return `${GITHUB_AUDIO_CONFIG.folderPath}${GITHUB_AUDIO_CONFIG.filePrefix}${padded}${GITHUB_AUDIO_CONFIG.fileExtension}`;
+      }
+      return '';
+    }
+
+    function syncAudioSourceForDay(day) {
+      const audio = getAudioEl();
+      const session = getSession(day);
+      const resolvedUrl = resolveSessionAudioUrl(session);
+      if (loadedAudioDay !== day) {
+        audio.pause();
+        isAudioPlaying = false;
+        audioStatusMsg = '';
+        loadedAudioDay = day;
+        if (resolvedUrl) {
+          audio.src = resolvedUrl;
+          audio.playbackRate = state.playbackSpeed || 1;
+          const savedPos = state.audioPositions[day] || 0;
+          audio.onloadedmetadata = () => {
+            if (savedPos > 0 && isFinite(audio.duration) && savedPos < audio.duration - 2) {
+              audio.currentTime = savedPos;
+            }
+            updateAudioPlayerUI();
+          };
+          setupMediaSession(session);
+        } else {
+          audio.removeAttribute('src');
+          audio.load();
+        }
+      }
+    }
+
+    // کنترل از صفحه‌ی قفل و هدفون (Media Session)
+    function setupMediaSession(session) {
+      if (!('mediaSession' in navigator) || typeof MediaMetadata === 'undefined') return;
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: session.title,
+          artist: 'media.montazer.ir',
+          album: 'مراقبه ماه رجب ۱۴۴۸'
+        });
+        navigator.mediaSession.setActionHandler('play', () => { if (getAudioEl().paused) togglePlayPause(); });
+        navigator.mediaSession.setActionHandler('pause', () => { if (!getAudioEl().paused) togglePlayPause(); });
+        navigator.mediaSession.setActionHandler('seekbackward', () => skipAudio(-15));
+        navigator.mediaSession.setActionHandler('seekforward', () => skipAudio(15));
+      } catch (e) { /* برخی مرورگرها پشتیبانی نمی‌کنند */ }
+    }
+
+    // فقط نوار پیشرفت و زمان را به‌روز می‌کند (بدون ساخت دوباره‌ی کل پلیر تا کشیدن نوار و لمس دکمه‌ها قطع نشود)
+    let isSeekingAudio = false;
+    let lastPosSave = 0;
+    function updateAudioProgressOnly() {
+      const audio = getAudioEl();
+      if (loadedAudioDay !== state.selectedDay) return;
+      const dur = (isFinite(audio.duration) && audio.duration > 0) ? audio.duration : 0;
+      const cur = audio.currentTime || 0;
+      const pct = dur > 0 ? Math.min(100, (cur / dur) * 100) : 0;
+      document.querySelectorAll('.js-ar').forEach(el => { if (!isSeekingAudio) el.value = pct; });
+      document.querySelectorAll('.js-ac').forEach(el => { el.textContent = formatTimeSec(cur); });
+      document.querySelectorAll('.js-ad').forEach(el => { el.textContent = dur > 0 ? formatTimeSec(dur) : '--:--'; });
+    }
+
+    // ---- دریافت خودکار عنوان، توضیح و لینک mp3 از صفحه‌ی منتظر (اگر سرور اجازه دهد) ----
+    const AUDIO_META_KEY = 'rajab_audio_meta_v1';
+    const AUDIO_META_TTL = 7 * 24 * 3600 * 1000;
+    let audioMetaCache = {};
+    try { audioMetaCache = JSON.parse(localStorage.getItem(AUDIO_META_KEY) || '{}') || {}; } catch (e) { audioMetaCache = {}; }
+
+    function escHtml(s) {
+      return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function htmlToText(html) {
+      const doc = new DOMParser().parseFromString(html || '', 'text/html');
+      doc.querySelectorAll('audio, script, style').forEach(n => n.remove());
+      return (doc.body.textContent || '').replace(/\s+/g, ' ').trim();
+    }
+
+    function parseAudioMeta(post) {
+      const title = htmlToText(post.title && post.title.rendered);
+      const content = (post.content && post.content.rendered) || '';
+      let desc = htmlToText(post.excerpt && post.excerpt.rendered) || htmlToText(content);
+      if (desc === title) desc = '';
+      if (desc.length > 260) desc = desc.slice(0, 257).trim() + '…';
+      let mp3 = '';
+      const doc = new DOMParser().parseFromString(content, 'text/html');
+      const el = doc.querySelector('audio source[src], audio[src], a[href*=".mp3"], a[href*=".m4a"]');
+      if (el) mp3 = el.getAttribute('src') || el.getAttribute('href') || '';
+      if (!mp3) { const m = content.match(/https?:\/\/[^"'\s<>]+\.(?:mp3|m4a)/i); if (m) mp3 = m[0]; }
+      if (!/^https?:\/\//i.test(mp3)) mp3 = '';
+      return { title, desc, mp3, t: Date.now() };
+    }
+
+    async function fetchAudioMeta(id) {
+      const cached = audioMetaCache[id];
+      if (cached && Date.now() - cached.t < AUDIO_META_TTL) return cached;
+      for (const type of ['posts', 'pages']) {
+        try {
+          const ctrl = new AbortController();
+          const timer = setTimeout(() => ctrl.abort(), 8000);
+          const res = await fetch(`https://media.montazer.ir/wp-json/wp/v2/${type}/${id}`, { signal: ctrl.signal });
+          clearTimeout(timer);
+          if (!res.ok) continue;
+          const meta = parseAudioMeta(await res.json());
+          if (meta.title) {
+            audioMetaCache[id] = meta;
+            try { localStorage.setItem(AUDIO_META_KEY, JSON.stringify(audioMetaCache)); } catch (e) {}
+            return meta;
+          }
+        } catch (e) { /* بسته‌بودن CORS یا قطعی شبکه: همان متن پیش‌فرض می‌ماند */ }
+      }
+      return null;
+    }
+
+    function applyAudioMeta(id, meta) {
+      DAILY_AUDIO.forEach(s => {
+        if (!s.sourceUrl.endsWith('?p=' + id)) return;
+        s.title = escHtml(meta.title);
+        s.desc = escHtml(meta.desc);
+        if (meta.mp3 && !AUDIO_DIRECT_URLS[s.day]) s.audioUrl = meta.mp3;
+      });
+    }
+
+    function audioSourceIds() {
+      return [...new Set(DAILY_AUDIO.map(s => (s.sourceUrl.match(/p=(\d+)/) || [])[1]).filter(Boolean))];
+    }
+
+    function applyCachedAudioMeta() {
+      audioSourceIds().forEach(id => {
+        const c = audioMetaCache[id];
+        if (c && c.title) applyAudioMeta(id, c);
+      });
+    }
+
+    async function hydrateAudioMeta() {
+      let changed = false;
+      await Promise.all(audioSourceIds().map(async id => {
+        const meta = await fetchAudioMeta(id);
+        if (meta) { applyAudioMeta(id, meta); changed = true; }
+      }));
+      if (!changed || isSeekingAudio) return;
+      if (!isAudioPlaying) { loadedAudioDay = null; syncAudioSourceForDay(state.selectedDay); }
+      updateAudioPlayerUI();
+      if (currentActiveTab === 'audio') renderAudioTab();
+    }
+
+    // ---- برنامه‌ی نصب‌شدنی و کار آفلاین ----
+    let deferredInstallPrompt = null;
+    function setInstallButtonsVisible(visible) {
+      document.querySelectorAll('.js-install').forEach(b => b.classList.toggle('hidden', !visible));
+    }
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      setInstallButtonsVisible(true);
+    });
+    window.addEventListener('appinstalled', () => {
+      deferredInstallPrompt = null;
+      setInstallButtonsVisible(false);
+      showToast('برنامه نصب شد.');
+    });
+    async function installApp() {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      try { await deferredInstallPrompt.userChoice; } catch (e) {}
+      deferredInstallPrompt = null;
+      setInstallButtonsVisible(false);
+    }
+    window.addEventListener('load', () => {
+      if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      }
+      const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
+      const isStandalone = window.navigator.standalone || window.matchMedia('(display-mode: standalone)').matches;
+      const hint = document.getElementById('iosInstallHint');
+      if (hint && isIos && !isStandalone) hint.classList.remove('hidden');
+    });
+    window.addEventListener('offline', () => showToast('اینترنت قطع شد. سایت آفلاین کار می‌کند؛ صوت‌ها و همگام‌سازی ابری به اینترنت نیاز دارند.'));
+    window.addEventListener('online', () => showToast('اینترنت وصل شد.'));
+
+    // تایمر خواب: پخش را بعد از چند دقیقه متوقف می‌کند
+    const SLEEP_STEPS = [0, 15, 30, 60];
+    let sleepMinutes = 0;
+    let sleepTimerId = null;
+    function cycleSleepTimer() {
+      sleepMinutes = SLEEP_STEPS[(SLEEP_STEPS.indexOf(sleepMinutes) + 1) % SLEEP_STEPS.length];
+      clearTimeout(sleepTimerId);
+      sleepTimerId = null;
+      if (sleepMinutes) {
+        sleepTimerId = setTimeout(() => {
+          getAudioEl().pause();
+          sleepMinutes = 0;
+          updateAudioPlayerUI();
+          showToast('پخش با تایمر خواب متوقف شد.');
+        }, sleepMinutes * 60000);
+        showToast(`پخش بعد از ${toPersianDigits(sleepMinutes)} دقیقه متوقف می‌شود.`);
+      } else {
+        showToast('تایمر خواب خاموش شد.');
+      }
+      updateAudioPlayerUI();
+    }
+
+    function downloadTextFile(name, text, mime) {
+      const url = URL.createObjectURL(new Blob(['\ufeff' + text], { type: mime + ';charset=utf-8' }));
+      const a = document.createElement('a');
+      a.href = url; a.download = name;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function downloadProgressCsv() {
+      const rows = [['روز', 'درصد انجام اعمال', 'صوت شنیده شد']];
+      RAJAB_DAYS.forEach(d => rows.push([d.day, computeDayCompletionPercent(d.day), state.audioListened[d.day] ? 'بله' : 'خیر']));
+      downloadTextFile('rajab-1448-progress.csv', rows.map(r => r.join(',')).join('\r\n'), 'text/csv');
+      showToast('گزارش پیشرفت دانلود شد.');
+    }
+
+    function downloadAudioList() {
+      const lines = ['فهرست صوت‌های مراقبه ماه رجب ۱۴۴۸', ''];
+      DAILY_AUDIO.forEach(s => lines.push(`روز ${toPersianDigits(s.day)}: ${s.sourceUrl}`));
+      downloadTextFile('rajab-1448-audio-links.txt', lines.join('\r\n'), 'text/plain');
+      showToast('فهرست پیوندها دانلود شد.');
+    }
+
+    async function shareSite() {
+      const data = { title: document.title, text: 'برنامه ۳۰ روزه مراقبه ماه رجب ۱۴۴۸', url: location.href.split('#')[0] };
+      try {
+        if (navigator.share) { await navigator.share(data); return; }
+      } catch (e) {
+        if (e && e.name === 'AbortError') return;
+      }
+      copyTextSafe(data.url, 'پیوند سایت کپی شد.');
+    }
+
+    // چاپ همیشه با تم روشن
+    let wasDarkBeforePrint = false;
+    window.addEventListener('beforeprint', () => {
+      wasDarkBeforePrint = document.documentElement.classList.contains('dark');
+      document.documentElement.classList.remove('dark');
+    });
+    window.addEventListener('afterprint', () => {
+      if (wasDarkBeforePrint) document.documentElement.classList.add('dark');
+    });
+
+    async function downloadAudio(day) {
+      const url = resolveSessionAudioUrl(getSession(day));
+      if (!url) return;
+      const ext = ((url.split('?')[0].match(/\.(mp3|m4a|wav|ogg)$/i)) || ['', 'mp3'])[1];
+      const fileName = `rajab-1448-day-${String(day).padStart(2, '0')}.${ext}`;
+      showToast('دانلود شروع شد…');
+      const save = (href, blank) => {
+        const a = document.createElement('a');
+        a.href = href; a.download = fileName;
+        if (blank) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+        document.body.appendChild(a); a.click(); a.remove();
+      };
+      try {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('bad status');
+        const blobUrl = URL.createObjectURL(await res.blob());
+        save(blobUrl, false);
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 10000);
+      } catch (e) {
+        save(url, true); // اگر سرور اجازه‌ی دانلود مستقیم ندهد، فایل در تب جدید باز می‌شود
+      }
+    }
+
+    function togglePlayPause() {
+      const day = state.selectedDay;
+      const session = getSession(day);
+      const resolvedUrl = resolveSessionAudioUrl(session);
+      const audio = getAudioEl();
+
+      if (!resolvedUrl) {
+        audioStatusMsg = 'برای این روز از دکمه‌ی «گوش دادن در سایت منتظر» استفاده کنید.';
+        updateAudioPlayerUI();
+        return;
+      }
+
+      syncAudioSourceForDay(day);
+      audioStatusMsg = '';
+
+      if (audio.paused) {
+        audio.playbackRate = state.playbackSpeed || 1;
+        audio.play().then(() => {
+          isAudioPlaying = true;
+          updateAudioPlayerUI();
+        }).catch(() => {
+          audioStatusMsg = 'پخش این فایل ممکن نشد. اتصال اینترنت را بررسی کنید یا از پیوند صفحه‌ی منبع گوش دهید.';
+          isAudioPlaying = false;
+          updateAudioPlayerUI();
+        });
+      } else {
+        audio.pause();
+        isAudioPlaying = false;
+        updateAudioPlayerUI();
+      }
+    }
+
+    function skipAudio(deltaSeconds) {
+      const audio = getAudioEl();
+      if (!resolveSessionAudioUrl(getSession(state.selectedDay))) return;
+      if (isFinite(audio.duration)) {
+        audio.currentTime = Math.max(0, Math.min(audio.duration, audio.currentTime + deltaSeconds));
+        state.audioPositions[state.selectedDay] = audio.currentTime;
+        saveState(true);
+        updateAudioPlayerUI();
+      }
+    }
+
+    function seekAudio(percent) {
+      const audio = getAudioEl();
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        audio.currentTime = (Number(percent) / 100) * audio.duration;
+        state.audioPositions[state.selectedDay] = audio.currentTime;
+        updateAudioProgressOnly();
+      }
+    }
+
+    function cyclePlaybackSpeed() {
+      const idx = SPEED_STEPS.indexOf(state.playbackSpeed || 1);
+      state.playbackSpeed = SPEED_STEPS[(idx + 1) % SPEED_STEPS.length];
+      getAudioEl().playbackRate = state.playbackSpeed;
+      saveState(true);
+      updateAudioPlayerUI();
+    }
+
+    function toggleAudioListened(day) {
+      state.audioListened[day] = !state.audioListened[day];
+      saveState();
+      renderToday();
+      if (currentActiveTab === 'audio') renderAudioTab();
+      if (currentActiveTab === 'matrix') renderMatrix();
+    }
+
+    function buildCustomPlayerHtml(day, compact = false) {
+      const session = getSession(day);
+      const listened = !!state.audioListened[day];
+      const audio = getAudioEl();
+      const hasUrl = !!resolveSessionAudioUrl(session);
+      const curTime = (loadedAudioDay === day && hasUrl) ? (audio.currentTime || state.audioPositions[day] || 0) : (state.audioPositions[day] || 0);
+      const dur = (loadedAudioDay === day && isFinite(audio.duration) && audio.duration > 0) ? audio.duration : 0;
+      const pct = dur > 0 ? Math.min(100, (curTime / dur) * 100) : 0;
+
+      return `
+        <div class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5">
+              <span class="w-9 h-9 rounded-2xl bg-emerald-100 dark:bg-emerald-900/40 text-emeraldDeep-700 dark:text-emerald-300 flex items-center justify-center text-lg shrink-0">🎧</span>
+              <div>
+                <div class="text-[11px] font-bold text-amber-600 dark:text-amber-400">صوت مراقبه — روز ${toPersianDigits(day)} رجب</div>
+                <h3 class="font-bold text-sm sm:text-base text-slate-800 dark:text-slate-100">${session.title}</h3>
+                ${session.note ? `<p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${session.note}</p>` : ''}
+              </div>
+            </div>
+
+            <button onclick="toggleAudioListened(${day})" class="px-3 py-1.5 rounded-xl text-xs font-bold border transition ${
+              listened
+                ? 'bg-emerald-600 text-white border-emerald-600'
+                : 'bg-cream-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-emerald-900/10 dark:border-slate-700 hover:bg-emerald-50'
+            }">
+              ${listened ? '✓ شنیده شد' : 'ثبت شنیده شدن'}
+            </button>
+          </div>
+
+          <p class="text-xs sm:text-[13px] leading-7 text-slate-600 dark:text-slate-300">${session.desc || 'برای دیدن معرفی کامل این صوت، صفحه‌ی منتظر را باز کنید.'}</p>
+
+          ${hasUrl ? `<div class="flex items-center gap-2 sm:gap-3">
+            <button onclick="togglePlayPause()" aria-label="پخش یا توقف" class="w-11 h-11 rounded-2xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white flex items-center justify-center shadow-sm transition active:scale-95 shrink-0" title="پخش یا توقف">
+              ${isAudioPlaying && loadedAudioDay === day
+                ? '<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>'
+                : '<svg class="w-5 h-5 mr-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>'}
+            </button>
+
+            <button onclick="skipAudio(-15)" class="px-2.5 py-2 rounded-xl bg-cream-100 dark:bg-slate-800 hover:bg-emerald-100 dark:hover:bg-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 transition shrink-0" title="۱۵ ثانیه عقب">۱۵-</button>
+            <button onclick="skipAudio(15)" class="px-2.5 py-2 rounded-xl bg-cream-100 dark:bg-slate-800 hover:bg-emerald-100 dark:hover:bg-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 transition shrink-0" title="۱۵ ثانیه جلو">۱۵+</button>
+
+            <div class="flex-1 flex flex-col gap-1 min-w-0">
+              <input type="range" min="0" max="100" step="0.5" value="${pct}" aria-label="جابه‌جایی در صوت" oninput="seekAudio(this.value)" onpointerdown="isSeekingAudio=true" onpointerup="isSeekingAudio=false" onpointercancel="isSeekingAudio=false" onchange="isSeekingAudio=false" class="audio-range js-ar w-full" dir="ltr" />
+              <div class="flex items-center justify-between text-[10px] font-mono text-slate-500 dark:text-slate-400" dir="ltr">
+                <span class="js-ac">${formatTimeSec(curTime)}</span>
+                <span class="js-ad">${dur > 0 ? formatTimeSec(dur) : '--:--'}</span>
+              </div>
+            </div>
+
+            <button onclick="cyclePlaybackSpeed()" class="px-2.5 py-2 rounded-xl bg-amber-100 dark:bg-amber-900/40 text-amber-900 dark:text-amber-200 text-xs font-bold transition shrink-0" dir="ltr">
+              ${state.playbackSpeed || 1}x
+            </button>
+          </div>` : ''}
+
+          ${session.sourceUrl ? `
+          <div class="flex flex-wrap items-center gap-2">
+            ${hasUrl ? `<button onclick="downloadAudio(${day})" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white transition active:scale-95">⬇ دانلود صوت</button><button onclick="cycleSleepTimer()" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 transition active:scale-95">⏲ ${sleepMinutes ? toPersianDigits(sleepMinutes) + ' دقیقه' : 'تایمر خواب'}</button>` : ''}
+            <a href="${session.sourceUrl}" target="_blank" rel="noopener noreferrer" class="${hasUrl
+              ? 'px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 dark:bg-slate-800 text-emeraldDeep-700 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-slate-700'
+              : 'flex-1 sm:flex-none text-center px-5 py-3 rounded-2xl text-sm font-bold bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white shadow-sm'} transition active:scale-95">
+              ${hasUrl ? 'صفحه‌ی منبع در منتظر' : '🎧 گوش دادن در سایت منتظر'}
+            </a>
+            ${(session.extraLinks || []).map(l => `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-100 dark:bg-amber-900/40 text-amber-900 dark:text-amber-200 transition active:scale-95">${l.label}</a>`).join('')}
+          </div>
+          ${hasUrl ? '' : '<p class="text-[11px] text-slate-500 dark:text-slate-400">برای دانلود از دکمه‌ی دانلود همان صفحه استفاده کنید. پس از شنیدن، «ثبت شنیده شدن» را بزنید تا در آمار ثبت شود.</p>'}` : ''}
+
+          ${audioStatusMsg ? `<p class="text-xs text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 rounded-xl px-3 py-2 border border-amber-200/70 dark:border-amber-800/40">${audioStatusMsg}</p>` : ''}
+          <div class="flex items-center justify-between gap-2 pt-2 border-t border-emerald-900/10 dark:border-slate-800">
+            <button onclick="changeDay(-1)" ${day <= 1 ? 'disabled' : ''} class="px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 disabled:opacity-30 transition active:scale-95">روز قبل</button>
+            <button onclick="changeDay(1)" ${day >= 30 ? 'disabled' : ''} class="px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 disabled:opacity-30 transition active:scale-95">روز بعد</button>
+          </div>
+          ${compact ? `<div class="text-left"><button onclick="switchTab('audio')" class="text-xs font-bold text-emeraldDeep-700 dark:text-emerald-300 hover:underline">مشاهده همه ۳۰ جلسه صوتی ←</button></div>` : ''}
+        </div>
+      `;
+    }
+
+    function updateAudioPlayerUI() {
+      const todayEl = document.getElementById('todayAudioContainer');
+      if (todayEl && currentActiveTab === 'today') {
+        todayEl.innerHTML = buildCustomPlayerHtml(state.selectedDay, true);
+      }
+      const fullEl = document.getElementById('fullAudioPlayerContainer');
+      if (fullEl && currentActiveTab === 'audio') {
+        fullEl.innerHTML = buildCustomPlayerHtml(state.selectedDay, false);
+      }
+    }
+
+    function renderAudioTab() {
+      document.getElementById('fullAudioPlayerContainer').innerHTML = buildCustomPlayerHtml(state.selectedDay, false);
+      const listenedCount = DAILY_AUDIO.filter(s => state.audioListened[s.day]).length;
+      document.getElementById('audioProgressSummary').textContent = `${toPersianDigits(listenedCount)} از ۳۰ جلسه`;
+
+      document.getElementById('audioSessionList').innerHTML = DAILY_AUDIO.map(s => {
+        const active = s.day === state.selectedDay;
+        const listened = !!state.audioListened[s.day];
+        return `
+          <button onclick="selectAudioSession(${s.day})" class="text-right p-3.5 rounded-2xl border transition flex items-center justify-between gap-2 ${
+            active
+              ? 'bg-emeraldDeep-700 text-white border-emeraldDeep-700 shadow-sm'
+              : 'bg-cream-50 dark:bg-slate-900/60 border-emerald-900/10 dark:border-slate-800 hover:border-emerald-500/40'
+          }">
+            <div class="min-w-0">
+              <div class="text-[11px] ${active ? 'text-amber-200' : 'text-slate-500 dark:text-slate-400'} font-bold">روز ${toPersianDigits(s.day)} رجب</div>
+              <div class="font-bold text-xs sm:text-sm truncate mt-0.5 ${active ? 'text-white' : 'text-slate-800 dark:text-slate-100'}">${s.title}</div>
+            </div>
+            <span class="text-xs px-2 py-1 rounded-xl shrink-0 font-bold ${
+              listened
+                ? (active ? 'bg-white/20 text-amber-200' : 'bg-emerald-100 dark:bg-emerald-900/50 text-emeraldDeep-700 dark:text-emerald-300')
+                : (active ? 'bg-white/10 text-white/80' : 'bg-slate-200/70 dark:bg-slate-800 text-slate-500')
+            }">${listened ? '✓ شنیده شد' : (resolveSessionAudioUrl(s) ? 'پخش' : 'گوش دادن')}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectAudioSession(day) {
+      selectDay(day);
+      renderAudioTab();
+    }
+
+    // =========================================================================
+    // 13. RENDER MATRIX, GUIDE & STATS TABS
+    // =========================================================================
+    function renderMatrix() {
+      document.getElementById('matrixGrid').innerHTML = RAJAB_DAYS.map(dayObj => {
+        const pct = computeDayCompletionPercent(dayObj.day);
+        const d = getDayData(dayObj.day);
+        const isSelected = dayObj.day === state.selectedDay;
+        const listened = !!state.audioListened[dayObj.day];
+
+        let toneCls = 'bg-cream-50 dark:bg-slate-900/70 border-slate-200 dark:border-slate-800';
+        if (pct >= 80) toneCls = 'bg-emerald-50 dark:bg-emerald-950/35 border-emerald-400/70 dark:border-emerald-700/70';
+        else if (pct > 0) toneCls = 'bg-amber-50/75 dark:bg-amber-950/25 border-amber-300/70 dark:border-amber-700/50';
+
+        return `
+          <button onclick="jumpFromMatrix(${dayObj.day})" class="text-right p-3 rounded-2xl border transition hover:scale-[1.01] active:scale-[0.98] ${toneCls} ${isSelected ? 'ring-2 ring-emeraldDeep-700 dark:ring-amber-400' : ''}">
+            <div class="flex items-center justify-between gap-1">
+              <span class="font-extrabold text-sm text-emeraldDeep-800 dark:text-emerald-300">${toPersianDigits(dayObj.day)} رجب</span>
+              <span class="text-xs font-bold px-2 py-0.5 rounded-lg bg-white/80 dark:bg-slate-800 text-slate-700 dark:text-slate-200">${toPersianDigits(pct)}٪</span>
+            </div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">${dayObj.weekday} ${dayObj.shamsi}</div>
+            <div class="w-full h-1.5 bg-black/10 dark:bg-white/10 rounded-full overflow-hidden my-2">
+              <div class="h-full ${pct >= 80 ? 'bg-emerald-500' : 'bg-amber-400'} rounded-full" style="width: ${pct}%"></div>
+            </div>
+            <div class="flex items-center gap-1.5 text-[11px]">
+              ${d.fasting ? '<span title="روزه">🌙</span>' : ''}
+              ${listened ? '<span title="صوت شنیده شده">🎧</span>' : ''}
+              ${dayObj.occasion ? '<span title="مناسبت ویژه">✨</span>' : ''}
+              ${d.note && d.note.trim() ? '<span title="دارای یادداشت">✍️</span>' : ''}
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function jumpFromMatrix(day) {
+      selectDay(day);
+      switchTab('today');
+    }
+
+    function renderGuide() {
+      document.getElementById('guideCardsContainer').innerHTML = GUIDE_ITEMS.map((g, i) => `
+        <article class="bg-white dark:bg-[#111c20] rounded-3xl p-4 sm:p-5 shadow-sm border border-emerald-900/10 dark:border-slate-800 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-200">${g.badge}</span>
+              <h3 class="font-extrabold text-sm sm:text-base text-emeraldDeep-800 dark:text-emerald-300 mt-1.5">${g.title}</h3>
+            </div>
+            <button onclick="copyGuideItem(${i})" class="px-3 py-1.5 rounded-xl bg-cream-100 dark:bg-slate-800 hover:bg-emerald-100 dark:hover:bg-slate-700 text-xs font-bold text-emeraldDeep-700 dark:text-emerald-300 transition">کپی متن</button>
+          </div>
+          <div class="font-arabic text-base sm:text-lg text-slate-800 dark:text-amber-100 bg-cream-50 dark:bg-slate-900/70 rounded-2xl p-4 border border-emerald-900/10 dark:border-slate-800 whitespace-pre-line leading-loose">${g.arabic}</div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${g.translation}</p>
+        </article>
+      `).join('');
+    }
+
+    function copyGuideItem(index) {
+      const g = GUIDE_ITEMS[index];
+      if (!g) return;
+      copyTextSafe(`${g.title}\n\n${g.arabic}\n\n${g.translation}`, 'متن دعا کپی شد.');
+    }
+
+    function renderStats() {
+      const t = computeMonthlyTotals();
+      const kpis = [
+        { label: 'میانگین مراقبه ماه', value: `${toPersianDigits(t.avgPct)}٪`, sub: `${toPersianDigits(t.activeDays)} روز فعال`, icon: '📈' },
+        { label: 'کل سوره توحید', value: formatNumberFa(t.totalTawhid), sub: `از هدف ${formatNumberFa(state.tawhidPlan)}`, icon: '✨' },
+        { label: 'کل استغفارها', value: formatNumberFa(t.totalIstighfar), sub: 'روزانه + صبح و شام', icon: '📿' },
+        { label: 'روزه و صوت', value: `${toPersianDigits(t.fastingDays)} روزه`, sub: `${toPersianDigits(t.audioCount)} از ۳۰ صوت مراقبه`, icon: '🌙' },
+      ];
+
+      document.getElementById('statsKpiGrid').innerHTML = kpis.map(k => `
+        <div class="bg-white dark:bg-[#111c20] rounded-3xl p-4 shadow-sm border border-emerald-900/10 dark:border-slate-800">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">${k.label}</span>
+            <span class="text-lg">${k.icon}</span>
+          </div>
+          <div class="text-xl sm:text-2xl font-extrabold text-emeraldDeep-800 dark:text-emerald-300 mt-2">${k.value}</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">${k.sub}</div>
+        </div>
+      `).join('');
+
+      const milestones = [
+        { label: `ختم سوره توحید (طرح ${formatNumberFa(state.tawhidPlan)} تایی)`, cur: t.totalTawhid, target: state.tawhidPlan, color: 'bg-emerald-500' },
+        { label: 'ختم ۱٬۰۰۰ مرتبه «لا اله الا الله»', cur: t.totalTahlil, target: 1000, color: 'bg-amber-400' },
+        { label: 'نمازهای اول وقت ماه رجب (۱۵۰ نوبت)', cur: t.prayersTotal, target: 150, color: 'bg-sky-500' },
+        { label: 'شنیدن ۳۰ جلسه صوتی', cur: t.audioCount, target: 30, color: 'bg-indigo-500' },
+      ];
+
+      document.getElementById('statsMilestonesCard').innerHTML = `
+        <h3 class="font-extrabold text-sm sm:text-base text-slate-800 dark:text-slate-100">پیشرفت اهداف ۳۰ روزه</h3>
+        <div class="space-y-3.5">
+          ${milestones.map(m => {
+            const pct = Math.min(100, Math.round((m.cur / m.target) * 100));
+            return `
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between text-xs font-bold">
+                  <span class="text-slate-700 dark:text-slate-200">${m.label}</span>
+                  <span class="text-emeraldDeep-700 dark:text-emerald-300">${formatNumberFa(m.cur)} از ${formatNumberFa(m.target)} (${toPersianDigits(pct)}٪)</span>
+                </div>
+                <div class="w-full h-2.5 bg-cream-200 dark:bg-slate-800 rounded-full overflow-hidden">
+                  <div class="h-full ${m.color} rounded-full transition-all duration-300" style="width: ${pct}%"></div>
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+
+      updateSyncStatusUI();
+    }
+
+    // =========================================================================
+    // 14. BACKUP (JSON FILE), TRANSFER CODE & CLOUD SYNC (FIREBASE REST)
+    // =========================================================================
+    function buildCleanExportPayload() {
+      const compactDays = {};
+      Object.keys(state.days || {}).forEach(dayKey => {
+        const d = state.days[dayKey];
+        const hasPrayer = d.prayers && Object.values(d.prayers).some(Boolean);
+        const hasFlag = d.duaYaManArjuhu || d.quran || d.sadaqah || d.fasting || d.specialDeed;
+        const hasCount = (d.istighfar1 || d.istighfar2 || d.tahlil || d.tawhid || d.salawat || d.morningIstighfar || d.eveningIstighfar);
+        const hasNote = d.note && d.note.trim().length > 0;
+        if (hasPrayer || hasFlag || hasCount || hasNote) {
+          compactDays[dayKey] = d;
+        }
+      });
+
+      return {
+        app: 'rajab-moraqebeh-1448',
+        version: 2,
+        exportedAt: new Date().toISOString(),
+        data: {
+          selectedDay: state.selectedDay,
+          tawhidPlan: state.tawhidPlan,
+          theme: state.theme,
+          tasbihSound: state.tasbihSound,
+          playbackSpeed: state.playbackSpeed,
+          days: compactDays,
+          audioListened: state.audioListened || {},
+          audioPositions: state.audioPositions || {},
+          updatedAt: state.updatedAt || Date.now(),
+        }
+      };
+    }
+
+    function encodeUnicodeBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = '';
+      bytes.forEach(b => { bin += String.fromCharCode(b); });
+      return btoa(bin);
+    }
+
+    function decodeUnicodeBase64(b64) {
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    function generateTransferCode() {
+      const payload = buildCleanExportPayload();
+      return 'RAJAB1448:' + encodeUnicodeBase64(JSON.stringify(payload));
+    }
+
+    function parseBackupObject(rawObj) {
+      if (!rawObj || typeof rawObj !== 'object') throw new Error('ساختار پشتیبان معتبر نیست.');
+      const data = rawObj.app === 'rajab-moraqebeh-1448' && rawObj.data ? rawObj.data : rawObj;
+      if (typeof data !== 'object' || (!data.days && !data.audioListened)) {
+        throw new Error('این فایل متعلق به برنامه مراقبه ماه رجب نیست.');
+      }
+      return data;
+    }
+
+    function summarizeRestorableData(data) {
+      const dayKeys = Object.keys(data.days || {});
+      let tawhidSum = 0;
+      dayKeys.forEach(k => { tawhidSum += Number((data.days[k] && data.days[k].tawhid) || 0); });
+      const audioSum = Object.values(data.audioListened || {}).filter(Boolean).length;
+      return `${toPersianDigits(dayKeys.length)} روز ثبت‌شده، ${formatNumberFa(tawhidSum)} سوره توحید و ${toPersianDigits(audioSum)} جلسه صوتی`;
+    }
+
+    function applyRestoredData(data) {
+      state = {
+        ...state,
+        selectedDay: Number(data.selectedDay) >= 1 && Number(data.selectedDay) <= 30 ? Number(data.selectedDay) : state.selectedDay,
+        tawhidPlan: data.tawhidPlan === 10000 ? 10000 : 1000,
+        theme: data.theme === 'dark' ? 'dark' : 'light',
+        tasbihSound: data.tasbihSound !== undefined ? !!data.tasbihSound : true,
+        playbackSpeed: SPEED_STEPS.includes(data.playbackSpeed) ? data.playbackSpeed : 1,
+        days: data.days || {},
+        audioListened: data.audioListened || {},
+        audioPositions: data.audioPositions || {},
+        updatedAt: Date.now(),
+      };
+      applyTheme();
+      saveState(true);
+      renderToday();
+      if (currentActiveTab === 'audio') renderAudioTab();
+      if (currentActiveTab === 'matrix') renderMatrix();
+      if (currentActiveTab === 'stats') renderStats();
+      showToast('سوابق مراقبه شما با موفقیت بازیابی شد.');
+    }
+
+    function downloadBackupFile() {
+      try {
+        const payload = buildCleanExportPayload();
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        const dateTag = new Date().toISOString().slice(0, 10);
+        a.href = url;
+        a.download = `rajab-1448-backup-${dateTag}.json`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast('فایل پشتیبان با موفقیت دانلود شد.');
+      } catch (e) {
+        console.error(e);
+        showToast('خطا در ساخت فایل پشتیبان.');
+      }
+    }
+
+    function triggerRestoreFile() {
+      const input = document.getElementById('backupFileInput');
+      if (input) {
+        input.value = '';
+        input.click();
+      }
+    }
+
+    function handleBackupFileSelect(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          const data = parseBackupObject(parsed);
+          const summary = summarizeRestorableData(data);
+          openConfirmModal(
+            '📦',
+            'تأیید بازیابی از فایل پشتیبان',
+            `فایل معتبر است و شامل ${summary} می‌باشد. آیا با اطلاعات فعلی جایگزین شود؟`,
+            'بله، بازیابی شود',
+            () => {
+              applyRestoredData(data);
+              closeBackupModal();
+            }
+          );
+        } catch (e) {
+          showToast(e.message || 'فایل انتخاب‌شده معتبر نیست.');
+        }
+      };
+      reader.readAsText(file, 'utf-8');
+    }
+
+    function copyTransferCode() {
+      try {
+        const code = generateTransferCode();
+        copyTextSafe(code, 'کد انتقال پشتیبان کپی شد! آن را در پیام‌های ذخیره‌شده نگه دارید.');
+      } catch (e) {
+        showToast('خطا در ساخت کد انتقال.');
+      }
+    }
+
+    function copyRestoreLink() {
+      try {
+        const code = generateTransferCode();
+        const base = `${window.location.origin}${window.location.pathname}`;
+        const link = `${base}#restore=${encodeURIComponent(code)}`;
+        if (link.length > 7500) {
+          copyTextSafe(code, 'حجم یادداشت‌ها برای لینک زیاد بود؛ به‌جای آن «کد پشتیبان» کپی شد.');
+          return;
+        }
+        copyTextSafe(link, 'لینک بازیابی مستقیم کپی شد! با باز کردن آن در دستگاه دیگر، سوابق منتقل می‌شود.');
+      } catch (e) {
+        showToast('خطا در ساخت لینک انتقال.');
+      }
+    }
+
+    function promptRestoreFromPayloadString(rawText, sourceLabel = 'کد انتقال') {
+      try {
+        const cleaned = (rawText || '').trim();
+        if (!cleaned) {
+          showToast('لطفاً ابتدا کد پشتیبان را وارد کنید.');
+          return;
+        }
+        let parsedObj = null;
+        if (cleaned.startsWith('RAJAB1448:')) {
+          const jsonStr = decodeUnicodeBase64(cleaned.slice('RAJAB1448:'.length));
+          parsedObj = JSON.parse(jsonStr);
+        } else {
+          parsedObj = JSON.parse(cleaned);
+        }
+        const data = parseBackupObject(parsedObj);
+        const summary = summarizeRestorableData(data);
+        openConfirmModal(
+          '🔑',
+          `تأیید بازیابی از ${sourceLabel}`,
+          `اطلاعات معتبر است (${summary}). آیا با سوابق فعلی این دستگاه جایگزین شود؟`,
+          'بله، جایگزین شود',
+          () => {
+            applyRestoredData(data);
+            const ta = document.getElementById('restoreCodeTextarea');
+            if (ta) ta.value = '';
+            closeBackupModal();
+          }
+        );
+      } catch (e) {
+        showToast('کد واردشده نامعتبر یا ناقص است.');
+      }
+    }
+
+    function restoreFromTransferCode() {
+      const ta = document.getElementById('restoreCodeTextarea');
+      promptRestoreFromPayloadString(ta ? ta.value : '', 'کد انتقال');
+    }
+
+    function getActiveFirebaseUrl() {
+      const url = (cloudPrefs.customFirebaseUrl || CLOUD_SYNC_CONFIG.firebaseDbUrl || '').trim();
+      return url.replace(/\/+$/, '');
+    }
+
+    function isCloudConfigured() {
+      return /^https:\/\/.+firebaseio\.com$|^https:\/\/.+\.firebasedatabase\.app$/i.test(getActiveFirebaseUrl());
+    }
+
+    async function deriveSyncKey(username, pin) {
+      const normalized = `${username.trim().toLowerCase()}::${pin.trim()}::rajab1448_salt_v2`;
+      if (window.crypto && window.crypto.subtle) {
+        const buf = await window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(normalized));
+        return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+      }
+      let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
+      for (let i = 0; i < normalized.length; i++) {
+        const ch = normalized.charCodeAt(i);
+        h1 = Math.imul(h1 ^ ch, 2654435761);
+        h2 = Math.imul(h2 ^ ch, 1597334677);
+      }
+      return (h1 >>> 0).toString(16) + (h2 >>> 0).toString(16);
+    }
+
+    function readCloudFormInputs() {
+      const user = (document.getElementById('cloudSyncUser')?.value || cloudPrefs.user || '').trim();
+      const pin = (document.getElementById('cloudSyncPin')?.value || cloudPrefs.pin || '').trim();
+      if (!user || user.length < 3) {
+        setCloudFeedback('لطفاً یک شناسه شخصی (حداقل ۳ حرف انگلیسی یا عدد) وارد کنید.', 'error');
+        return null;
+      }
+      if (!pin || pin.length < 4) {
+        setCloudFeedback('لطفاً یک رمز شخصی (حداقل ۴ کاراکتر) وارد کنید.', 'error');
+        return null;
+      }
+      cloudPrefs.user = user;
+      cloudPrefs.pin = pin;
+      saveCloudPrefs();
+      return { user, pin };
+    }
+
+    function setCloudFeedback(msg, type = 'info') {
+      const el = document.getElementById('cloudActionFeedback');
+      if (!el) return;
+      el.textContent = msg;
+      el.className = type === 'error'
+        ? 'text-xs font-bold text-rose-600 dark:text-rose-400 min-h-[18px]'
+        : type === 'success'
+        ? 'text-xs font-bold text-emerald-600 dark:text-emerald-400 min-h-[18px]'
+        : 'text-xs font-medium text-sky-600 dark:text-sky-400 min-h-[18px]';
+    }
+
+    async function cloudSyncUpload(silent = false) {
+      if (!isCloudConfigured()) {
+        if (!silent) setCloudFeedback('ابتدا آدرس پایگاه‌داده Firebase را در بخش «تنظیم آدرس پایگاه‌داده ابری» وارد کنید.', 'error');
+        return;
+      }
+      const creds = silent ? { user: cloudPrefs.user, pin: cloudPrefs.pin } : readCloudFormInputs();
+      if (!creds || !creds.user || !creds.pin) return;
+
+      if (!silent) setCloudFeedback('در حال ارسال سوابق به فضای ابری...', 'info');
+      try {
+        const key = await deriveSyncKey(creds.user, creds.pin);
+        const endpoint = `${getActiveFirebaseUrl()}/${CLOUD_SYNC_CONFIG.nodePrefix}/${key}.json`;
+        const payload = buildCleanExportPayload();
+        const res = await fetch(endpoint, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        if (!res.ok) throw new Error(`کد خطا: ${res.status}`);
+        cloudPrefs.lastCloudSyncAt = Date.now();
+        saveCloudPrefs();
+        if (!silent) {
+          setCloudFeedback('سوابق شما با موفقیت در فضای ابری ذخیره شد ✓', 'success');
+          showToast('ذخیره‌سازی ابری با موفقیت انجام شد.');
+        }
+      } catch (e) {
+        console.error(e);
+        if (!silent) setCloudFeedback('اتصال به فضای ابری ناموفق بود. آدرس Firebase و دسترسی اینترنت را بررسی کنید.', 'error');
+      }
+    }
+
+    async function cloudSyncDownload() {
+      if (!isCloudConfigured()) {
+        setCloudFeedback('ابتدا آدرس پایگاه‌داده Firebase را در بخش تنظیمات پایین وارد کنید.', 'error');
+        return;
+      }
+      const creds = readCloudFormInputs();
+      if (!creds) return;
+
+      setCloudFeedback('در حال جستجوی سوابق شما در فضای ابری...', 'info');
+      try {
+        const key = await deriveSyncKey(creds.user, creds.pin);
+        const endpoint = `${getActiveFirebaseUrl()}/${CLOUD_SYNC_CONFIG.nodePrefix}/${key}.json`;
+        const res = await fetch(endpoint);
+        if (!res.ok) throw new Error(`کد خطا: ${res.status}`);
+        const json = await res.json();
+        if (!json) {
+          setCloudFeedback('سابقه‌ای با این شناسه و رمز در فضای ابری یافت نشد.', 'error');
+          return;
+        }
+        const data = parseBackupObject(json);
+        const summary = summarizeRestorableData(data);
+        setCloudFeedback('سوابق یافت شد؛ منتظر تأیید شما...', 'info');
+        openConfirmModal(
+          '☁️',
+          'دریافت سوابق از فضای ابری',
+          `نسخه ابری شامل ${summary} یافت شد. آیا با اطلاعات فعلی این دستگاه جایگزین شود؟`,
+          'بله، بازیابی شود',
+          () => {
+            applyRestoredData(data);
+            cloudPrefs.lastCloudSyncAt = Date.now();
+            saveCloudPrefs();
+            setCloudFeedback('سوابق با موفقیت از فضای ابری دریافت شد ✓', 'success');
+            closeBackupModal();
+          }
+        );
+      } catch (e) {
+        console.error(e);
+        setCloudFeedback('خطا در دریافت از فضای ابری. لطفاً اتصال اینترنت و آدرس پایگاه‌داده را بررسی کنید.', 'error');
+      }
+    }
+
+    function toggleCloudAutoSync(checked) {
+      cloudPrefs.autoSync = !!checked;
+      saveCloudPrefs();
+      if (checked && !isCloudConfigured()) {
+        setCloudFeedback('همگام‌سازی خودکار پس از وارد کردن آدرس Firebase فعال خواهد شد.', 'info');
+      }
+    }
+
+    function saveCustomFirebaseUrl() {
+      const input = document.getElementById('customFirebaseUrlInput');
+      const val = (input ? input.value : '').trim().replace(/\/+$/, '');
+      if (val && !/^https:\/\/.+firebaseio\.com$|^https:\/\/.+\.firebasedatabase\.app$/i.test(val)) {
+        setCloudFeedback('آدرس باید با https:// شروع شود و به firebaseio.com یا firebasedatabase.app ختم شود.', 'error');
+        return;
+      }
+      cloudPrefs.customFirebaseUrl = val;
+      saveCloudPrefs();
+      renderCloudStatusBanner();
+      showToast(val ? 'آدرس پایگاه‌داده ابری ذخیره شد.' : 'آدرس پایگاه‌داده ابری پاک شد.');
+    }
+
+    function renderCloudStatusBanner() {
+      const banner = document.getElementById('cloudStatusBanner');
+      if (!banner) return;
+      if (isCloudConfigured()) {
+        const lastTxt = cloudPrefs.lastCloudSyncAt
+          ? `آخرین همگام‌سازی: ${new Date(cloudPrefs.lastCloudSyncAt).toLocaleTimeString('fa-IR', { hour: '2-digit', minute: '2-digit' })}`
+          : 'آماده برای ذخیره یا دریافت آنلاین';
+        banner.className = 'rounded-2xl p-3.5 text-xs leading-relaxed border bg-sky-50 dark:bg-sky-950/35 border-sky-300/70 dark:border-sky-700/50 text-sky-900 dark:text-sky-200';
+        banner.innerHTML = `<strong>✅ فضای ابری متصل است</strong> — ${lastTxt}. با وارد کردن یک شناسه و رمز شخصی، سوابق شما روی همه گوشی‌ها و مرورگرها همگام می‌شود.`;
+      } else {
+        banner.className = 'rounded-2xl p-3.5 text-xs leading-relaxed border bg-amber-50 dark:bg-amber-950/30 border-amber-300/70 dark:border-amber-700/50 text-amber-900 dark:text-amber-200';
+        banner.innerHTML = `<strong>ℹ️ حالت ذخیره محلی (آفلاین) فعال است.</strong> اطلاعات شما همین الان در مرورگر ذخیره می‌شود و با «فایل پشتیبان» یا «کد انتقال» قابل جابه‌جایی است. برای فعال‌سازی همگام‌سازی ابری آنلاین، آدرس رایگان Firebase را در کادر پایین وارد کنید.`;
+      }
+    }
+
+    function updateSyncStatusUI() {
+      const dot = document.getElementById('headerSyncDot');
+      const label = document.getElementById('headerSyncLabel');
+      const statsSaved = document.getElementById('statsLastSavedText');
+      const statsCloudBadge = document.getElementById('statsCloudStatusBadge');
+
+      const cloudReady = isCloudConfigured();
+      if (dot && label) {
+        if (cloudReady && cloudPrefs.lastCloudSyncAt) {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-sky-300 shrink-0 shadow-sm';
+          label.textContent = 'همگام با ابر';
+        } else {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-300 shrink-0 shadow-sm';
+          label.textContent = 'پشتیبان و ابری';
+        }
+      }
+
+      if (statsSaved && state.updatedAt) {
+        const timeStr = new Date(state.updatedAt).toLocaleTimeString('fa-IR', { hour: '2-digit', minute: '2-digit' });
+        statsSaved.textContent = `ذخیره خودکار در دستگاه (${timeStr})`;
+      }
+
+      if (statsCloudBadge) {
+        if (cloudReady) {
+          statsCloudBadge.textContent = 'متصل و آماده ✓';
+          statsCloudBadge.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-600 text-white';
+        } else {
+          statsCloudBadge.textContent = 'آماده اتصال';
+          statsCloudBadge.className = 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-200';
+        }
+      }
+    }
+
+    // =========================================================================
+    // 15. MODALS (BACKUP MODAL & CONFIRMATION MODAL)
+    // =========================================================================
+    function openBackupModal(initialTab = 'file') {
+      document.getElementById('backupModal').classList.remove('hidden');
+      const userEl = document.getElementById('cloudSyncUser');
+      const pinEl = document.getElementById('cloudSyncPin');
+      const autoEl = document.getElementById('cloudAutoSyncToggle');
+      const urlEl = document.getElementById('customFirebaseUrlInput');
+      if (userEl) userEl.value = cloudPrefs.user || '';
+      if (pinEl) pinEl.value = cloudPrefs.pin || '';
+      if (autoEl) autoEl.checked = !!cloudPrefs.autoSync;
+      if (urlEl) urlEl.value = cloudPrefs.customFirebaseUrl || CLOUD_SYNC_CONFIG.firebaseDbUrl || '';
+      setCloudFeedback('');
+      renderCloudStatusBanner();
+      switchBackupModalTab(initialTab);
+    }
+
+    function closeBackupModal() {
+      document.getElementById('backupModal').classList.add('hidden');
+    }
+
+    function switchBackupModalTab(tab) {
+      ['file', 'code', 'cloud'].forEach(t => {
+        const panel = document.getElementById(`bmPanel-${t}`);
+        const btn = document.getElementById(`bmTab-${t}`);
+        if (panel) panel.classList.toggle('hidden', t !== tab);
+        if (btn) {
+          btn.className = t === tab
+            ? 'py-2 px-2 rounded-xl text-xs font-bold transition bg-white dark:bg-slate-800 text-emeraldDeep-800 dark:text-emerald-300 shadow-sm'
+            : 'py-2 px-2 rounded-xl text-xs font-bold transition text-slate-600 dark:text-slate-400 hover:text-slate-800';
+        }
+      });
+    }
+
+    function openConfirmModal(icon, title, message, okLabel, onConfirm) {
+      document.getElementById('confirmModalIcon').textContent = icon || '⚠️';
+      document.getElementById('confirmModalTitle').textContent = title;
+      document.getElementById('confirmModalMessage').textContent = message;
+      document.getElementById('confirmModalOkBtn').textContent = okLabel || 'تأیید';
+      pendingConfirmAction = onConfirm;
+      document.getElementById('confirmModal').classList.remove('hidden');
+    }
+
+    function closeConfirmModal() {
+      document.getElementById('confirmModal').classList.add('hidden');
+      pendingConfirmAction = null;
+    }
+
+    function executePendingConfirm() {
+      const fn = pendingConfirmAction;
+      closeConfirmModal();
+      if (typeof fn === 'function') fn();
+    }
+
+    function openResetConfirmModal() {
+      openConfirmModal(
+        '🗑️',
+        'پاک‌سازی کامل اطلاعات این دستگاه',
+        'تمام اعمال، شمارنده‌ها، یادداشت‌ها و وضعیت صوت‌های ثبت‌شده در این مرورگر پاک خواهد شد. پیشنهاد می‌شود پیش از پاک‌سازی، فایل پشتیبان دانلود کنید.',
+        'بله، پاک شود',
+        () => {
+          state.days = {};
+          state.audioListened = {};
+          state.audioPositions = {};
+          saveState(true);
+          renderToday();
+          renderStats();
+          showToast('تمام اطلاعات این دستگاه پاک‌سازی شد.');
+        }
+      );
+    }
+
+    // =========================================================================
+    // 16. INITIALIZATION & EVENT LISTENERS
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      applyCachedAudioMeta();
+      syncAudioSourceForDay(state.selectedDay);
+
+      const audio = getAudioEl();
+      audio.addEventListener('timeupdate', () => {
+        if (loadedAudioDay === state.selectedDay && isFinite(audio.currentTime)) {
+          state.audioPositions[state.selectedDay] = audio.currentTime;
+          const now = Date.now();
+          if (now - lastPosSave > 5000) {
+            lastPosSave = now;
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+          }
+          updateAudioProgressOnly();
+        }
+      });
+
+      // همگام‌ماندن دکمه‌ی پخش با کلیدهای هدفون و صفحه‌ی قفل
+      audio.addEventListener('play', () => {
+        if (!isAudioPlaying && loadedAudioDay === state.selectedDay) { isAudioPlaying = true; updateAudioPlayerUI(); }
+      });
+      audio.addEventListener('pause', () => {
+        if (isAudioPlaying && !audio.ended) { isAudioPlaying = false; updateAudioPlayerUI(); }
+      });
+
+      audio.addEventListener('ended', () => {
+        isAudioPlaying = false;
+        state.audioListened[state.selectedDay] = true;
+        state.audioPositions[state.selectedDay] = 0;
+        saveState();
+        renderToday();
+        if (currentActiveTab === 'audio') renderAudioTab();
+        if (currentActiveTab === 'matrix') renderMatrix();
+        showToast('جلسه صوتی به پایان رسید و به عنوان «شنیده شد» ثبت گردید.');
+      });
+
+      audio.addEventListener('error', () => {
+        if (isAudioPlaying) {
+          isAudioPlaying = false;
+          audioStatusMsg = 'پخش این فایل ممکن نشد. اتصال اینترنت را بررسی کنید یا از پیوند صفحه‌ی منبع گوش دهید.';
+          updateAudioPlayerUI();
+        }
+      });
+
+      window.addEventListener('keydown', (e) => {
+        const tasbihOpen = !document.getElementById('tasbihModal').classList.contains('hidden');
+        if (tasbihOpen && (e.code === 'Space' || e.code === 'Enter')) {
+          if (document.activeElement.tagName !== 'BUTTON' && document.activeElement.tagName !== 'INPUT') {
+            e.preventDefault();
+            incrementActiveCounter(1);
+          }
+        }
+        if (e.key === 'Escape') {
+          if (!document.getElementById('confirmModal').classList.contains('hidden')) closeConfirmModal();
+          else if (tasbihOpen) closeTasbihModal();
+          else if (!document.getElementById('backupModal').classList.contains('hidden')) closeBackupModal();
+        }
+      });
+
+      window.addEventListener('hashchange', () => {
+        const hashInfo = readUrlHash();
+        if (hashInfo.restore) {
+          promptRestoreFromPayloadString(decodeURIComponent(hashInfo.restore), 'لینک بازیابی');
+          return;
+        }
+        if (hashInfo.day && hashInfo.day !== state.selectedDay) {
+          state.selectedDay = hashInfo.day;
+          syncAudioSourceForDay(state.selectedDay);
+        }
+        if (hashInfo.tab && hashInfo.tab !== currentActiveTab) {
+          switchTab(hashInfo.tab);
+        } else {
+          renderToday();
+        }
+      });
+
+      switchTab(currentActiveTab);
+      updateSyncStatusUI();
+      hydrateAudioMeta();
+    });
+  </script>
+</body>
+</html>

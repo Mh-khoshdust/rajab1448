@@ -1,0 +1,17 @@
+{
+  "name": "مراقبه ماه رجب المرجب ۱۴۴۸",
+  "short_name": "مراقبه رجب",
+  "description": "برنامه ۳۰ روزه اعمال، اذکار، ذکرشمار و صوت‌های مراقبه ماه رجب ۱۴۴۸",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdfbf7",
+  "theme_color": "#084741",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
